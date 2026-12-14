@@ -4,15 +4,9 @@ title: Research
 permalink: /research/
 description: "Research by Dr. Jing Yan at Tennessee State University on AI in education, learning analytics, and STEM and engineering education, with current and completed research projects."
 ---
-<section class="page-head page-head-compact">
+<section class="section section-tight research-top">
   <div class="wrap">
-    <h1>Research Projects</h1>
-  </div>
-</section>
-
-<section class="section section-tight">
-  <div class="wrap">
-    <h2 class="section-title">Research Areas</h2>
+    <h1 class="section-title">Research Areas</h1>
     <div class="grid grid-3 area-cards">
       {% for t in site.data.research.themes %}
       <article class="card area-card" id="theme-{{ t.id }}">
@@ -32,7 +26,7 @@ description: "Research by Dr. Jing Yan at Tennessee State University on AI in ed
   </div>
 </section>
 
-<section class="section section-alt section-tight" id="projects">
+<section class="section section-alt section-tight research-projects" id="projects">
   <div class="wrap">
     <h2 class="section-title">Selected Research Projects</h2>
     {% assign groups = "current|Current,completed|Completed" | split: "," %}

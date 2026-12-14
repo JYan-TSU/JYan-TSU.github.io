@@ -444,3 +444,9 @@ a.tag:hover { background: #d7e5f3; }
 .brand-links a { font-size: .78rem; font-weight: 500; color: var(--accent); text-decoration: none; padding: 3px 10px; border: 1px solid var(--line); border-radius: 99px; background: #fff; white-space: nowrap; }
 .brand-links a:hover { border-color: var(--accent); }
 @media (max-width: 860px) { .brand-wrap { gap: 10px; } .brand-links a { font-size: .72rem; padding: 2px 8px; } }
+
+/* Research page without page header (2026-12-14) */
+.research-top { padding: 28px 0 28px; }
+.research-top h1.section-title { font-size: 1.55rem; margin-bottom: 1rem; }
+.research-projects { padding: 28px 0 36px; }
+.research-projects .section-title { margin-bottom: 1rem; }
