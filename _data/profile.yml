@@ -57,13 +57,13 @@ bio:
 
 # Service and recognition (Home page). Leave a list empty ([]) to hide it.
 service:
-  - text: "Editorial Board Member, Frontiers"
-    url: "http://www.frontiersj.org/editorial-team"
   - text: "Panel Reviewer, National Science Foundation (NSF)"
     url: ""
   - text: "Session Chair, Artificial Intelligence 1, 2026 ASEE Southeastern Section Conference"
     url: ""
-  - text: "Peer Reviewer: European Journal of Education; Heliyon; International Journal of Educational Development; Journal for STEM Education Research"
+  - text: "International Peer-Reviewed Journal Reviewer: European Journal of Education; Heliyon; International Journal of Educational Development; Journal for STEM Education Research"
+    url: ""
+  - text: "Editorial Board Member, Frontiers Journal"
     url: ""
 awards:
   - text: "Faculty Excellence Award in Service, College of Engineering, Tennessee State University, 2025"

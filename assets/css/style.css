@@ -406,3 +406,25 @@ a.tag:hover { background: #d7e5f3; }
 .plain-list li { padding: 8px 0; border-bottom: 1px solid var(--line); font-size: .95rem; }
 .plain-list li:last-child { border-bottom: 0; }
 .plain-list a { color: var(--ink); }
+
+/* Compact home page (2026-12-14) */
+.hero { padding: 44px 0 40px; }
+.hero-inner { grid-template-columns: 1fr 210px; gap: 44px; }
+.hero-photo .avatar { width: 210px; height: 262px; }
+.hero-title { margin-bottom: .8rem; }
+.hero .lead { font-size: 1.05rem; margin-bottom: 0; }
+.hero .actions { margin-top: 1.1rem; }
+.home-areas { padding-top: 30px; padding-bottom: 30px; }
+.home-service { padding: 28px 0 32px; }
+.home-info { gap: 40px; }
+.area-chips { gap: 8px; margin-top: 8px; }
+.area-chip { padding: 8px 14px; gap: 8px; font-size: .95rem; }
+.area-chip .icon { width: 18px; height: 18px; }
+.edu-compact { margin-top: 6px; }
+.edu-compact li { padding: 7px 0; }
+.profile-inline { margin-top: 10px; }
+.plain-list { margin-top: 4px; }
+.plain-list li { padding: 6px 0; }
+.home-areas .eyebrow, .home-service .eyebrow { margin-bottom: .4rem; }
+@media (max-width: 860px) { .hero { padding: 32px 0; } .hero-inner { grid-template-columns: 1fr; gap: 24px; } .hero-photo .avatar { width: 150px; height: 188px; } }
+.home-sub { margin-top: 1.6rem; }
