@@ -1,61 +1,21 @@
 # ---------------------------------------------------------------
-# RESEARCH TEAM
-# To add a person, copy an entry in the right group. When a student
-# graduates, move their entry to "alumni".
-#
-#   photo:   file name in assets/img/team/, e.g. "jdoe.jpg"
-#            (leave empty for a neutral placeholder)
-#   website: personal or profile page (leave empty to hide)
-#   areas:   theme ids from research.yml: ai, analytics, stem, hbcu
-#            (connects the person to research themes)
-#
-# The entries below are PLACEHOLDERS showing the format.
+# RESEARCH TEAM (Team page)
+# Copy an entry to add a person. Leave a field empty ("") to hide it.
+#   photo: file name in assets/img/visitors/ (visitors only)
 # ---------------------------------------------------------------
 
 faculty:
-  - name: "[ADD: Name]"
-    title: "[ADD: Title]"
-    institution: "[ADD: Institution]"
-    role: "Faculty collaborator"
-    interests: "[ADD: Research interests]"
-    bio: "[ADD: One or two sentence biography]"
-    project: "[ADD: Shared project]"
-    website: ""
-    photo: ""
-    areas: [ai]
+  - name: "Dr. Lin Li"
+    detail: ""
+  - name: "Dr. Shihui Liu"
+    detail: ""
 
-graduate:
-  - name: "[ADD: Name]"
-    program: "[ADD: Degree and program]"
-    department: "[ADD: Department]"
-    role: "Graduate researcher"
-    interests: "[ADD: Research interests]"
-    project: "[ADD: Current research project]"
-    description: "[ADD: One or two sentences about their work]"
-    website: ""
-    photo: ""
-    areas: [analytics]
+research_assistants:
+  - name: "Yanqing Lou"
+    detail: "M.S. in Computer Science, Northeastern University"
 
-undergraduate:
-  - name: "[ADD: Name]"
-    major: "[ADD: Major]"
-    role: "Undergraduate researcher"
-    interests: "[ADD: Research interests]"
-    project: "[ADD: Current research project]"
-    photo: ""
-    areas: [stem]
-
-# External research collaborators (other institutions, partners, evaluators).
-collaborators:
-  - name: "[ADD: Name]"
-    position: "[ADD: Position]"
-    institution: "[ADD: Institution]"
-    role: "[ADD: Role in the project, e.g. Research collaborator or External evaluator]"
-    interests: "[ADD: Research interests]"
-    project: "[ADD: Related project]"
-    website: ""
-    photo: ""
-    areas: [hbcu]
+# External research collaborators (other institutions).
+collaborators: []
 
 # Visiting scholars and visiting students who spent time with the team.
 #   type:     scholar or student
@@ -70,7 +30,7 @@ visitors:
     period: "Jan 2025 – Jul 2026"
     focus: "Course-based undergraduate research experiences (CUREs), research-integrated teaching, student motivation, and learning gains in engineering education"
     website: ""
-    photo: ""
+    photo: "li-yang.jpg"
     areas: [stem, hbcu]
 
   - name: "Xia Zhao"
@@ -80,7 +40,7 @@ visitors:
     period: "Feb 2025 – Feb 2026"
     focus: "STEM education research on CUREs-based curriculum, with quantitative data analysis"
     website: ""
-    photo: ""
+    photo: "xia-zhao.jpg"
     areas: [stem]
 
   - name: "Yihan Gao"
@@ -90,7 +50,7 @@ visitors:
     period: "May 2025 – Oct 2025"
     focus: "Survey design and evaluation of STEM summer camp programs; learning assistants at TSU"
     website: ""
-    photo: ""
+    photo: "yihan-gao.jpg"
     areas: [stem]
 
   - name: "Hanwen Cao"
@@ -100,7 +60,7 @@ visitors:
     period: "Feb 2026 – Jun 2026"
     focus: "Generative AI adoption and STEM students' learning experiences"
     website: ""
-    photo: ""
+    photo: "hanwen-cao.jpg"
     areas: [ai, stem]
 
   - name: "Tong Wu"
@@ -110,7 +70,7 @@ visitors:
     period: "Feb 2026 – Jun 2026"
     focus: "AI-enhanced learning analytics in STEM education"
     website: ""
-    photo: ""
+    photo: "tong-wu.jpg"
     areas: [ai]
 
 # Team activity photos (Team page). Put files in assets/img/activities/.

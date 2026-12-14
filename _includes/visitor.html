@@ -1,11 +1,11 @@
-{%- comment -%} One visiting scholar or student card. Usage: {% include visitor.html m=person %} {%- endcomment -%}
+{%- comment -%} One visiting scholar or student card with a rectangular photo. {%- endcomment -%}
 {%- assign m = include.m -%}
-<article class="card person person-wide">
-  {% include avatar.html photo=m.photo alt=m.name %}
-  <div>
-    <h3>{% if m.website != "" %}<a href="{{ m.website }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</h3>
-    <p class="meta">{{ m.position }}<br>{{ m.institution }}</p>
-    <p><span class="label">Visit:</span> {{ m.period }}</p>
-    {% if m.focus != "" %}<p><span class="label">Research focus:</span> {{ m.focus }}</p>{% endif %}
+<article class="card visitor-card">
+  {% if m.photo and m.photo != "" %}<img class="visitor-photo" src="{{ '/assets/img/visitors/' | append: m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% else %}<div class="visitor-photo visitor-photo-empty" aria-hidden="true">{% include icon.html name="person" %}</div>{% endif %}
+  <div class="visitor-body">
+    <h4>{% if m.website != "" %}<a href="{{ m.website }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</h4>
+    <p class="meta">{{ m.position }} · {{ m.institution }}</p>
+    <p class="visitor-line"><span class="label">Visit:</span> {{ m.period }}</p>
+    {% if m.focus != "" %}<p class="visitor-line"><span class="label">Focus:</span> {{ m.focus }}</p>{% endif %}
   </div>
 </article>
