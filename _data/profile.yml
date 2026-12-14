@@ -54,11 +54,11 @@ bio:
 service:
   - text: "NSF Panel Reviewer"
     url: ""
-  - text: "Conference Session Chair"
+  - text: "2026 ASEE SE Session Chair"
     url: ""
-  - text: "Peer-Reviewed Journal Reviewer: European Journal of Education; Heliyon; International Journal of Educational Development; Journal for STEM Education Research"
+  - text: "Journal Reviewer: European Journal of Education; Heliyon; International Journal of Educational Development; Journal for STEM Education Research"
     url: ""
-  - text: "Editorial Board Member"
+  - text: "Frontiers Editorial Board Member"
     url: ""
 awards:
   - text: "Faculty Excellence Award in Service, College of Engineering, Tennessee State University, 2025"
