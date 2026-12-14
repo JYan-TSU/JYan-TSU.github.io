@@ -14,10 +14,12 @@ research_assistants:
   - name: "Yanqing Lou"
     detail: "M.S. in Computer Science, Northeastern University"
   - name: "William Guo"
-    detail: "High school student"
+    detail: "High school student, Montgomery Bell Academy"
 
 # External research collaborators (other institutions).
-collaborators: []
+collaborators:
+  - name: "Dr. Kaiqi Xiong"
+    detail: "Professor of Computer Science, University of South Florida; Co-PI"
 
 # Visiting scholars and visiting students who spent time with the team.
 #   type:     scholar or student
