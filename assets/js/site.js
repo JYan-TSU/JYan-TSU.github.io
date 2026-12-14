@@ -77,7 +77,7 @@
 
   // Publications: search + year / area / type
   var pubs = $all('#publications .pub');
-  if (pubs.length) {
+  if (pubs.length && document.getElementById('pub-search')) {
     var search = document.getElementById('pub-search');
     var yearSel = document.getElementById('pub-year');
     var areaSel = document.getElementById('pub-area');
