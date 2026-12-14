@@ -401,3 +401,4 @@ a.tag:hover { background: #d7e5f3; }
 .edu-compact { margin-top: 12px; }
 .edu-compact li { padding: 10px 0; }
 @media (max-width: 860px) { .home-info { grid-template-columns: 1fr; gap: 28px; } }
+.profile-inline { margin-top: 14px; display: flex; gap: 18px; font-weight: 500; }

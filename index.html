@@ -39,6 +39,7 @@ title: Home
         <li><span class="edu-degree">{{ e.degree }}</span><span class="edu-detail">{{ e.field }}<br><span class="meta">{{ e.institution }}</span></span></li>
         {% endfor %}
       </ul>
+      <p class="profile-inline">{% for l in p.links %}{% if l.url != "" %}<a href="{{ l.url }}">{{ l.label }}</a>{% endif %}{% endfor %}</p>
     </div>
   </div>
 </section>
