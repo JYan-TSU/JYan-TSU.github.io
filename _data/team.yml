@@ -17,9 +17,7 @@ research_assistants:
     detail: "High school student, Montgomery Bell Academy"
 
 # External research collaborators (other institutions).
-collaborators:
-  - name: "Dr. Kaiqi Xiong"
-    detail: "Professor of Computer Science, University of South Florida"
+collaborators: []
 
 # Visiting scholars and visiting students who spent time with the team.
 #   type:     scholar or student
