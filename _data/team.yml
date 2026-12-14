@@ -27,7 +27,7 @@ collaborators:
 #   period:   visit dates, e.g. "Sep 2024 – Aug 2025"
 #   focus:    what they worked on during the visit
 visitors:
-  - name: "Li Yang"
+  - name: "Dr. Li Yang"
     type: scholar
     position: "Associate Professor"
     institution: "Nanjing University of Posts and Telecommunications, China"
@@ -37,7 +37,7 @@ visitors:
     photo: "li-yang.jpg"
     areas: [stem, hbcu]
 
-  - name: "Xia Zhao"
+  - name: "Dr. Xia Zhao"
     type: scholar
     position: "Professor"
     institution: "Hebei University of Economics and Business, China"
@@ -81,8 +81,6 @@ visitors:
 gallery:
   - file: "asee-se-2026-memphis.jpg"
     caption: "ASEE Southeastern Section Conference, University of Memphis, March 2026. From left: Li Yang, Tong Wu, Hanwen Cao, Jing Yan, Lin Li"
-  - file: "la-session-tsu.jpg"
-    caption: "Yihan Gao leading a Learning Assistant (LA) session at Tennessee State University"
   - file: "poster-session.jpg"
     caption: "Poster session at the ASEE Southeastern Section Conference, University of Memphis, March 2026 (Tong Wu, center)"
   - file: "asee-se-2026-presentation.jpg"
