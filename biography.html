@@ -2,7 +2,7 @@
 layout: default
 title: Biography
 permalink: /biography/
-description: "Biography of Dr. Jing Yan, Research Associate Professor of Engineering Education at Tennessee State University: current position, research focus, and academic background."
+description: "Biography of Dr. Jing Yan, Research Associate Professor of Engineering Education at Tennessee State University: current position and academic background."
 ---
 {% assign p = site.data.profile %}
 <section class="page-head">
@@ -25,16 +25,6 @@ description: "Biography of Dr. Jing Yan, Research Associate Professor of Enginee
 
       <h2>Current Position</h2>
       <p><strong>{{ p.title }}</strong><br>{{ p.institution }}</p>
-
-      <h2>Research Focus</h2>
-      <div class="focus">
-        <span>Artificial Intelligence</span><b>+</b><span>Learning Analytics</span><b>+</b><span>STEM Education</span>
-      </div>
-      <p>{{ p.statement }}</p>
-      <ol class="agenda agenda-inline" aria-label="Research agenda">
-        {% for step in site.data.research.agenda %}<li>{{ step }}</li>{% endfor %}
-      </ol>
-      <p><a href="{{ '/research/' | relative_url }}">Research themes and projects</a></p>
 
       <h2>Academic Background</h2>
       <ul class="edu">
