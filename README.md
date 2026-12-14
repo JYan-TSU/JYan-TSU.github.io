@@ -1,6 +1,6 @@
 # Jing Yan research website
 
-A six-page academic website (Home, About, Research, Team, Publications & Funding, Contact) built with Jekyll, which GitHub Pages builds automatically. No plugins or build tools are needed.
+A six-page academic website (Home, Biography, Research, Team, Publications & Funding, Contact) built with Jekyll, which GitHub Pages builds automatically. No plugins or build tools are needed.
 
 ## Updating content
 

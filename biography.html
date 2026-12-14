@@ -1,14 +1,14 @@
 ---
 layout: default
-title: About
-permalink: /about/
-description: "Academic profile of Dr. Jing Yan, Research Associate Professor of Engineering Education at Tennessee State University: biography, education, current position, and research focus."
+title: Biography
+permalink: /biography/
+description: "Biography of Dr. Jing Yan, Research Associate Professor of Engineering Education at Tennessee State University: current position, research focus, and academic background."
 ---
 {% assign p = site.data.profile %}
 <section class="page-head">
   <div class="wrap">
-    <p class="eyebrow">About</p>
-    <h1>Academic Profile</h1>
+    <p class="eyebrow">Biography</p>
+    <h1>Dr. Jing Yan</h1>
   </div>
 </section>
 
@@ -18,24 +18,13 @@ description: "Academic profile of Dr. Jing Yan, Research Associate Professor of 
       {% include avatar.html photo=p.photo dir="/assets/img/" alt="Portrait of Dr. Jing Yan" %}
       <h2>{{ p.name }}</h2>
       <p>{{ p.title }}<br>{{ p.institution }}</p>
-      <ul class="profile-links">
-        {% for l in p.links %}
-        <li>{% if l.url != "" %}<a href="{{ l.url }}">{{ l.label }}</a>{% else %}{{ l.label }} <span>[ADD: link]</span>{% endif %}</li>
-        {% endfor %}
-      </ul>
     </aside>
 
     <div class="prose">
-      <h2>Biography</h2>
       {% for para in p.bio %}<p>{{ para }}</p>{% endfor %}
 
       <h2>Current Position</h2>
       <p><strong>{{ p.title }}</strong><br>{{ p.institution }}</p>
-      <dl class="activities">
-        {% for a in p.activities %}
-        <div><dt>{{ a.label }}</dt><dd>{{ a.text }}</dd></div>
-        {% endfor %}
-      </dl>
 
       <h2>Research Focus</h2>
       <div class="focus">
@@ -52,7 +41,7 @@ description: "Academic profile of Dr. Jing Yan, Research Associate Professor of 
         {% for e in p.education %}
         <li>
           <span class="edu-degree">{{ e.degree }}</span>
-          <span class="edu-detail">{{ e.field }}<br><span class="meta">{{ e.institution }} · {{ e.year }}</span></span>
+          <span class="edu-detail">{{ e.field }}<br><span class="meta">{{ e.institution }}{% if e.year and e.year != "" %} · {{ e.year }}{% endif %}</span></span>
         </li>
         {% endfor %}
       </ul>

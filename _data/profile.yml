@@ -30,37 +30,21 @@ contact:
   department: "[ADD: department or center name]"
   address: "[ADD: mailing address], Tennessee State University, Nashville, TN"
 
-# External profiles. Leave url empty if you do not have one; it will show as a placeholder.
+# External profiles. Add more later (e.g. Google Scholar, LinkedIn) as label/url pairs.
 links:
-  - label: "Google Scholar"
-    url: ""
   - label: "ORCID"
     url: "https://orcid.org/0000-0001-9663-8110"
-  - label: "LinkedIn"
-    url: ""
-  - label: "University profile"
-    url: ""
 
-# Academic background. Fill in exactly as it should appear.
+# Academic background (Biography page). Year is optional; leave it out to hide.
 education:
   - degree: "Ph.D."
-    field: "[ADD: field]"
-    institution: "[ADD: institution]"
-    year: "[ADD: year]"
+    field: "Educational Administration and Supervision"
+    institution: "Jackson State University"
   - degree: "M.S."
-    field: "[ADD: field]"
-    institution: "[ADD: institution]"
-    year: "[ADD: year]"
-  - degree: "M.A."
-    field: "[ADD: field]"
-    institution: "[ADD: institution]"
-    year: "[ADD: year]"
-  - degree: "B.A."
-    field: "[ADD: field]"
-    institution: "[ADD: institution]"
-    year: "[ADD: year]"
+    field: "Computer Science"
+    institution: "Georgia Institute of Technology"
 
-# Biography paragraphs (About page).
+# Biography paragraphs (Biography page).
 bio:
   - >-
     Dr. Jing Yan is a Research Associate Professor of Engineering Education at Tennessee
@@ -68,17 +52,7 @@ bio:
     intelligence, learning analytics, and STEM education, with an emphasis on
     understanding and improving student learning and success in higher education.
   - >-
-    [ADD: academic background in one or two sentences, e.g. degrees and the
-    institutions where they were earned]
-  - >-
-    [ADD: previous academic positions and experience before joining Tennessee
-    State University]
+    Dr. Yan holds a Ph.D. in Educational Administration and Supervision from
+    Jackson State University and an M.S. in Computer Science from the Georgia
+    Institute of Technology.
 
-# Research, teaching and service activities (About page).
-activities:
-  - label: "Research"
-    text: "[ADD: current research activities, e.g. funded projects led or supported]"
-  - label: "Teaching"
-    text: "[ADD: courses taught or mentoring roles]"
-  - label: "Service"
-    text: "[ADD: committees, reviewing, editorial or professional service]"
