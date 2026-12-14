@@ -31,10 +31,6 @@ interests:
     icon: success
     theme: ""
     text: "Understanding and improving student learning and success in higher education."
-  - name: "HBCU STEM Education"
-    icon: hbcu
-    theme: "hbcu"
-    text: "STEM education and student success at Historically Black Colleges and Universities."
 
 # ---------------------------------------------------------------
 # RESEARCH THEMES (Research page). The id is used to tag projects
@@ -66,8 +62,3 @@ themes:
       - "STEM learning"
       - "Curriculum and instructional design"
       - "Student engagement"
-  - id: hbcu
-    name: "HBCU STEM Education"
-    icon: hbcu
-    text: "Research examining STEM education and student success at Historically Black Colleges and Universities."
-    topics: []
