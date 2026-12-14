@@ -115,6 +115,12 @@ visitors:
 
 # Team activity photos (Team page). Put files in assets/img/activities/.
 gallery:
+  - file: "asee-se-2026-memphis.jpg"
+    caption: "ASEE Southeastern Section Conference, University of Memphis, 2026"
+  - file: "la-session-tsu.jpg"
+    caption: "Learning Assistant (LA) session at Tennessee State University"
+  - file: "poster-session.jpg"
+    caption: "Poster session, [ADD: conference name and year]"
   - file: "asee-se-2026-presentation.jpg"
     caption: "Presentation at the ASEE Southeastern Section Conference, 2026"
   - file: "asee-se-2026-group.jpg"
