@@ -35,13 +35,13 @@ description: "Research by Dr. Jing Yan at Tennessee State University on AI in ed
 
 <section class="section section-alt section-tight" id="projects">
   <div class="wrap">
-    <h2 class="section-title">Research Projects</h2>
+    <h2 class="section-title">Selected Research Projects</h2>
     {% assign groups = "current|Current,completed|Completed" | split: "," %}
     {% for g in groups %}
     {% assign parts = g | split: "|" %}
     {% assign list = site.data.projects | where: "status", parts[0] %}
     {% if list.size > 0 %}
-    <h3 class="proj-group">{{ parts[1] }} <span class="meta">({{ list.size }})</span></h3>
+    <h3 class="proj-group">{{ parts[1] }}</h3>
     <ul class="proj-rows">
       {% for p in list %}
       <li id="{{ p.id }}">
