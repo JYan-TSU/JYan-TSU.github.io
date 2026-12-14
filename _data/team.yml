@@ -80,7 +80,7 @@ visitors:
 # Team activity photos (Team page). Put files in assets/img/activities/.
 gallery:
   - file: "craig-benson-visit.jpg"
-    caption: "Visit by Dr. Craig H. Benson, Member of the U.S. National Academy of Engineering, to the College of Engineering, Tennessee State University"
+    caption: "Dr. Lin Li introducing Dr. Craig H. Benson, Member of the U.S. National Academy of Engineering, during his visit to TSU"
   - file: "session-chair.jpg"
     caption: "Dr. Jing Yan serving as session chair at a conference"
   - file: "asee-se-2026-memphis.jpg"
@@ -89,8 +89,6 @@ gallery:
     caption: "Hanwen Cao presenting at a conference"
   - file: "li-yang-presentation.jpg"
     caption: "Dr. Li Yang presenting at a conference"
-  - file: "poster-session.jpg"
-    caption: "Poster session at a conference (Tong Wu, center)"
   - file: "asee-se-2026-group.jpg"
     caption: "Team members at a conference"
   - file: "learning-assistants.jpg"
