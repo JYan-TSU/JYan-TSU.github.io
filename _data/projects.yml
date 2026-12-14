@@ -25,7 +25,7 @@
 
 - id: nsf-eir-learning-analytics
   title: "Super Intelligence-Driven Learning Analytics to Predict Student Performance in STEM Education"
-  agency: "National Science Foundation (NSF)"
+  agency: "National Science Foundation"
   program: "Excellence in Research"
   award: ""
   role: pi
@@ -67,7 +67,7 @@
 
 - id: nsf-hbcu-up-ai-curriculum
   title: "Integrating Artificial Intelligence and Research-Based Experiential Learning into STEM Curriculum to Enhance Education and Student Retention"
-  agency: "National Science Foundation (NSF)"
+  agency: "National Science Foundation"
   program: "Implementation Project"
   award: ""
   role: co-pi
@@ -88,7 +88,7 @@
 
 - id: nsf-ujima
   title: "UJIMA: Building Research Capacity"
-  agency: "National Science Foundation (NSF)"
+  agency: "National Science Foundation"
   program: "Ideas Labs"
   award: ""
   role: co-pi
@@ -109,7 +109,7 @@
 
 - id: nsf-catalyst-arvr
   title: "Application of AR/VR Technology Based on Project-oriented CDIO Approach to Enhance STEM Education"
-  agency: "National Science Foundation (NSF)"
+  agency: "National Science Foundation"
   program: "Catalyst Research on Broadening Participation in STEM"
   award: ""
   role: co-pi
@@ -130,7 +130,7 @@
 
 - id: nsf-s-stem-hub
   title: "S-STEM Organizational Partnerships Research Hub"
-  agency: "National Science Foundation (NSF)"
+  agency: "National Science Foundation"
   program: "S-STEM"
   award: ""
   role: co-pi
@@ -151,7 +151,7 @@
 
 - id: tsufi-prem
   title: "Partnership for Research and Education in Materials (PREM)"
-  agency: "National Science Foundation (NSF)"
+  agency: "National Science Foundation"
   program: "Partnership for Research and Education in Materials (PREM)"
   award: ""
   role: other
@@ -172,7 +172,7 @@
 
 - id: nsf-hbcu-up-cures-studio
   title: "Enhancement of CUREs-based Curriculum and Immersive Engineering Studio to Enhance Engineering Education and Retention"
-  agency: "National Science Foundation (NSF)"
+  agency: "National Science Foundation"
   program: "Implementation Project"
   award: ""
   role: other
@@ -214,7 +214,7 @@
 
 - id: nsf-active-flipped-learning
   title: "Investigating the Effect of Active Flipped Learning in STEM Education"
-  agency: "National Science Foundation (NSF)"
+  agency: "National Science Foundation"
   program: ""
   award: ""
   role: other
@@ -235,7 +235,7 @@
 
 - id: nsf-promise-scholarships
   title: "S-STEM: Promoting Recruitment and Retention of Transfer Students in Science & Engineering (PROMISE) Program through STEM Scholarships"
-  agency: "National Science Foundation (NSF)"
+  agency: "National Science Foundation"
   program: ""
   award: ""
   role: other

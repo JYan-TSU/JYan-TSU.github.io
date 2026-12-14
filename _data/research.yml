@@ -40,8 +40,13 @@ themes:
   - id: ai
     name: "Artificial Intelligence in Education"
     icon: ai
-    text: "Research involving AI applications for teaching, learning, student performance, and educational decision-making."
-    topics: []
+    text: "Research involving:"
+    topics:
+      - "AI-driven learning analytics"
+      - "Student performance prediction"
+      - "AI in the STEM curriculum"
+      - "Generative AI adoption by STEM students"
+      - "AI in language teaching"
     members: ["William Guo", "Yanqing Lou", "Hanwen Cao"]
   - id: analytics
     name: "Learning Analytics"
