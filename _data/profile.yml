@@ -61,6 +61,8 @@ service:
     url: "http://www.frontiersj.org/editorial-team"
   - text: "Panel Reviewer, National Science Foundation (NSF)"
     url: ""
+  - text: "Session Chair, Artificial Intelligence 1, 2026 ASEE Southeastern Section Conference"
+    url: ""
   - text: "Peer Reviewer: European Journal of Education; Heliyon; International Journal of Educational Development; Journal for STEM Education Research"
     url: ""
 awards:
