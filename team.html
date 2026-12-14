@@ -112,6 +112,22 @@ description: "Faculty collaborators, graduate researchers, undergraduate researc
 </section>
 {% endif %}
 
+{% if team.gallery.size > 0 %}
+<section class="section section-alt" id="activities">
+  <div class="wrap">
+    <h2 class="section-title">Team Activities</h2>
+    <div class="grid grid-3 gallery">
+      {% for g in team.gallery %}
+      <figure class="gallery-item">
+        <img src="{{ '/assets/img/activities/' | append: g.file | relative_url }}" alt="{{ g.caption }}" loading="lazy">
+        <figcaption>{{ g.caption }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 {% if team.alumni.size > 0 %}
 <section class="section section-alt">
   <div class="wrap">

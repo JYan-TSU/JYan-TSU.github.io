@@ -70,7 +70,7 @@ visitors:
     period: "Jan 2025 – Jul 2026"
     focus: "Course-based undergraduate research experiences (CUREs), research-integrated teaching, student motivation, and learning gains in engineering education"
     website: ""
-    photo: ""
+    photo: "li-yang.jpg"
     areas: [stem, hbcu]
 
   - name: "Xia Zhao"
@@ -80,7 +80,7 @@ visitors:
     period: "Feb 2025 – Feb 2026"
     focus: "STEM education research on CUREs-based curriculum, with quantitative data analysis"
     website: ""
-    photo: ""
+    photo: "xia-zhao.jpg"
     areas: [stem]
 
   - name: "Yihan Gao"
@@ -100,7 +100,7 @@ visitors:
     period: "Feb 2026 – Jun 2026"
     focus: "Generative AI adoption and STEM students' learning experiences"
     website: ""
-    photo: ""
+    photo: "hanwen-cao.jpg"
     areas: [ai, stem]
 
   - name: "Tong Wu"
@@ -112,6 +112,15 @@ visitors:
     website: ""
     photo: ""
     areas: [ai, analytics]
+
+# Team activity photos (Team page). Put files in assets/img/activities/.
+gallery:
+  - file: "asee-se-2026-presentation.jpg"
+    caption: "Presentation at the ASEE Southeastern Section Conference, 2026"
+  - file: "asee-se-2026-group.jpg"
+    caption: "Team members at the ASEE Southeastern Section Conference, 2026"
+  - file: "concrete-canoe-2025.jpg"
+    caption: "ASCE Concrete Canoe Competition, 2025"
 
 # Former members (optional). Example:
 #  - name: "Name"
