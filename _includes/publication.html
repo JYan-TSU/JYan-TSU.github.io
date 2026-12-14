@@ -2,7 +2,9 @@
 {%- assign pub = include.pub -%}
 <li class="pub" data-type="{{ pub.type }}" data-year="{{ pub.year }}" data-areas="{{ pub.areas | join: ' ' }}">
   <p class="cite">
-    <span class="pub-authors">{{ pub.authors | replace: "Yan, J.", "<strong>Yan, J.</strong>" }}</span>
+    {%- assign au = pub.authors -%}
+    {%- for n in pub.underline -%}{%- assign un = "<u>" | append: n | append: "</u>" -%}{%- assign au = au | replace_first: n, un -%}{%- endfor -%}
+    <span class="pub-authors">{{ au | replace: "Yan, J.", "<strong>Yan, J.</strong>" }}</span>
     ({{ pub.year }}).
     <span class="pub-title">{% if pub.url != "" %}<a href="{{ pub.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}.</span>
     <em>{{ pub.venue }}</em>{% if pub.volume != "" %}, <em>{{ pub.volume }}</em>{% endif %}{% if pub.issue != "" %}({{ pub.issue }}){% endif %}{% if pub.pages != "" %}, {{ pub.pages }}{% endif %}.

@@ -11,12 +11,15 @@
 #
 #   Write "Yan, J.*" for corresponding author (the * is explained
 #   on the Publications page).
+#   underline: ["Name, X."] underlines a mentored visiting scholar or
+#   student author (as in the CV).
 #
 # Entries below are from the CV (Aug 2026 version).
 # ---------------------------------------------------------------
 
 - title: "Pre-course motivation, background characteristics, and reported course experiences in research-integrated engineering courses: An exploratory two-wave prospective study at a Historically Black University"
   authors: "Yang, L., Yan, J.*, & Li, L."
+  underline: ["Yang, L."]
   year: "2026"
   venue: "European Journal of Engineering Education"
   volume: ""
@@ -30,6 +33,7 @@
 
 - title: "Faculty perspectives on course-based undergraduate research experiences in engineering: Adoption, implementation, and institutional conditions"
   authors: "Yang, L., Yan, J.*, & Li, L."
+  underline: ["Yang, L."]
   year: "2026"
   venue: "Innovations in Education and Teaching International"
   volume: ""
@@ -43,6 +47,7 @@
 
 - title: "Factors influencing engaged learning among engineering undergraduates"
   authors: "Zhao, X., Yan, J.*, Ranganathan, P., Wen, K., Liu, S., & Li, L."
+  underline: ["Zhao, X."]
   year: "2026"
   venue: "International Journal of Engineering Education"
   volume: "42"
@@ -56,6 +61,7 @@
 
 - title: "Exploring the impact of curriculum-based research experiences on student engagement in STEM at HBCUs"
   authors: "Yan, J.*, Yang, L., Xiong, K., Liu, S., & Li, L."
+  underline: ["Yang, L."]
   year: "2026"
   venue: "Journal of Civil Engineering Education"
   volume: ""
@@ -69,6 +75,7 @@
 
 - title: "Apology strategies and ritual frame indicating expressions (RFIEs) in advanced Korean learners' Chinese: An interlanguage pragmatic study"
   authors: "Yang, L., Yan, J., & Yuan, Z. M."
+  underline: ["Yang, L."]
   year: "2026"
   venue: "System"
   volume: "138"
@@ -82,6 +89,7 @@
 
 - title: "NSF EIR: An evaluation of students' changes in engagement and attitudes in STEM summer camps"
   authors: "Gao, Y., Yan, J.*, & Li, L."
+  underline: ["Gao, Y."]
   year: "2026"
   venue: "2026 ASEE Annual Conference & Exposition, Charlotte, North Carolina"
   volume: ""
@@ -95,6 +103,7 @@
 
 - title: "NSF S-STEM: Factors influencing sense of belonging among STEM students at HBCUs: Evidence from a quantitative study"
   authors: "Zhao, X., Yan, J.*, & Li, L."
+  underline: ["Zhao, X."]
   year: "2026"
   venue: "2026 ASEE Annual Conference & Exposition, Charlotte, North Carolina"
   volume: ""
@@ -108,6 +117,7 @@
 
 - title: "NSF HBCU-UP: Discipline-specific patterns in research-integrated engineering courses at an HBCU"
   authors: "Yang, L., Yan, J.*, & Li, L."
+  underline: ["Yang, L."]
   year: "2026"
   venue: "2026 ASEE Annual Conference & Exposition, Charlotte, North Carolina"
   volume: ""
@@ -121,6 +131,7 @@
 
 - title: "Exploring the impacts of learning assistants on students' learning engagement and sense of belonging in STEM classrooms"
   authors: "Gao, Y., Yan, J.*, & Li, L."
+  underline: ["Gao, Y."]
   year: "2026"
   venue: "2026 ASEE Southeastern Section Conference, University of Memphis, Tennessee"
   volume: ""
@@ -134,6 +145,7 @@
 
 - title: "Predictors of student evaluations in engineering course-based undergraduate research experiences at an HBCU"
   authors: "Yang, L., Yan, J.*, & Li, L."
+  underline: ["Yang, L."]
   year: "2026"
   venue: "2026 ASEE Southeastern Section Conference, University of Memphis, Tennessee"
   volume: ""
@@ -147,6 +159,7 @@
 
 - title: "Bridging the engagement gap: How the Concrete Canoe Competition enhances learning engagement among underrepresented engineering students"
   authors: "Zhao, X., Yan, J.*, & Li, L."
+  underline: ["Zhao, X."]
   year: "2026"
   venue: "2026 ASEE Southeastern Section Conference, University of Memphis, Tennessee"
   volume: ""
@@ -251,6 +264,7 @@
 
 - title: "On translation of Report on the Work of the Government 2023 from the perspective of Skopos theory"
   authors: "He, R., & Yan, J.*"
+  underline: ["He, R."]
   year: "2024"
   venue: "International Journal of Language, Literature and Culture"
   volume: "4"
@@ -264,6 +278,7 @@
 
 - title: "An interpretation of the love tragedy in The Age of Innocence from the perspective of the topographical level"
   authors: "Mao, M., & Yan, J.*"
+  underline: ["Mao, M."]
   year: "2024"
   venue: "International Journal of Research Publications"
   volume: "140"
