@@ -1,40 +1,10 @@
 ---
-layout: default
-title: Biography
+layout: null
 permalink: /biography/
-description: "Biography of Dr. Jing Yan, Research Associate Professor of Engineering Education, College of Engineering, Tennessee State University: current position and academic background."
+sitemap: false
 ---
-{% assign p = site.data.profile %}
-<section class="page-head">
-  <div class="wrap">
-    <p class="eyebrow">Biography</p>
-    <h1>Dr. Jing Yan</h1>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap about-grid">
-    <aside class="profile-card">
-      {% include avatar.html photo=p.photo dir="/assets/img/" alt="Portrait of Dr. Jing Yan" %}
-      <h2>{{ p.name }}</h2>
-      <p>{{ p.title }}<br>{{ p.college }}, {{ p.institution }}</p>
-    </aside>
-
-    <div class="prose">
-      {% for para in p.bio %}<p>{{ para }}</p>{% endfor %}
-
-      <h2>Current Position</h2>
-      <p><strong>{{ p.title }}</strong><br>{{ p.college }}, {{ p.institution }}</p>
-
-      <h2>Academic Background</h2>
-      <ul class="edu">
-        {% for e in p.education %}
-        <li>
-          <span class="edu-degree">{{ e.degree }}</span>
-          <span class="edu-detail">{{ e.field }}<br><span class="meta">{{ e.institution }}{% if e.year and e.year != "" %} · {{ e.year }}{% endif %}</span></span>
-        </li>
-        {% endfor %}
-      </ul>
-    </div>
-  </div>
-</section>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Dr. Jing Yan</title>
+<meta http-equiv="refresh" content="0; url={{ '/' | relative_url }}">
+<link rel="canonical" href="{{ '/' | absolute_url }}"><meta name="robots" content="noindex"></head>
+<body><p><a href="{{ '/' | relative_url }}">Dr. Jing Yan</a></p></body></html>

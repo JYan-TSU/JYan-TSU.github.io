@@ -395,3 +395,9 @@ a.tag:hover { background: #d7e5f3; }
 .visitor-body h4 { margin: 0 0 2px; font-size: 1.02rem; }
 .visitor-body .meta { font-size: .85rem; margin: 0 0 8px; }
 .visitor-line { font-size: .88rem; margin: 0 0 4px; }
+
+/* Home: research areas + academic background side by side */
+.home-info { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: start; }
+.edu-compact { margin-top: 12px; }
+.edu-compact li { padding: 10px 0; }
+@media (max-width: 860px) { .home-info { grid-template-columns: 1fr; gap: 28px; } }

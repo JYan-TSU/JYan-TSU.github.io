@@ -9,7 +9,7 @@ title: Home
       <p class="eyebrow">{{ p.college }} · {{ p.institution }}</p>
       <h1>{{ p.name }}</h1>
       <p class="hero-title">{{ p.title }}</p>
-      <p class="lead">{{ p.statement }}</p>
+      <p class="lead">{% for para in p.bio %}{{ para }}{% endfor %}</p>
       <div class="actions">
         <a class="btn btn-primary" href="{{ '/research/' | relative_url }}">Research</a>
         <a class="btn" href="{{ '/publications/' | relative_url }}">Publications</a>
@@ -23,13 +23,22 @@ title: Home
 </section>
 
 <section class="section home-areas">
-  <div class="wrap">
-    <p class="eyebrow">Research Areas</p>
-    <div class="area-chips">
-      {% assign home_themes = site.data.research.themes | where_exp: "t", "t.id != 'hbcu'" %}
-      {% for t in home_themes %}
-      <a class="area-chip" href="{{ '/research/' | relative_url }}#theme-{{ t.id }}">{% include icon.html name=t.icon %}<span>{{ t.name }}</span></a>
-      {% endfor %}
+  <div class="wrap home-info">
+    <div>
+      <p class="eyebrow">Research Areas</p>
+      <div class="area-chips">
+        {% for t in site.data.research.themes %}
+        <a class="area-chip" href="{{ '/research/' | relative_url }}#theme-{{ t.id }}">{% include icon.html name=t.icon %}<span>{{ t.name }}</span></a>
+        {% endfor %}
+      </div>
+    </div>
+    <div>
+      <p class="eyebrow">Academic Background</p>
+      <ul class="edu edu-compact">
+        {% for e in p.education %}
+        <li><span class="edu-degree">{{ e.degree }}</span><span class="edu-detail">{{ e.field }}<br><span class="meta">{{ e.institution }}</span></span></li>
+        {% endfor %}
+      </ul>
     </div>
   </div>
 </section>
