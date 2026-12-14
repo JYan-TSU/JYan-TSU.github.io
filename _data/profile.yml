@@ -56,9 +56,9 @@ service:
     url: ""
   - text: "2026 ASEE SE Session Chair"
     url: ""
-  - text: "Journal Reviewer: European Journal of Education; Heliyon; International Journal of Educational Development; Journal for STEM Education Research"
-    url: ""
   - text: "Frontiers Editorial Board Member"
+    url: ""
+  - text: "Journal Reviewer: European Journal of Education; Heliyon; International Journal of Educational Development; Journal for STEM Education Research"
     url: ""
 awards:
   - text: "Faculty Excellence Award in Service, College of Engineering, Tennessee State University, 2025"

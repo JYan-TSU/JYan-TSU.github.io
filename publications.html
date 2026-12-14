@@ -5,15 +5,7 @@ permalink: /publications/
 description: "Publications of Dr. Jing Yan, Tennessee State University: journal articles and conference papers in AI in education, learning analytics, and STEM and engineering education."
 ---
 {% assign p = site.data.profile %}
-{% assign scholar = p.links | where: "label", "Google Scholar" | first %}
-{% assign orcid = p.links | where: "label", "ORCID" | first %}
-<section class="page-head page-head-row">
-  <div class="wrap">
-    <h1>Publications</h1>
-  </div>
-</section>
-
-<section class="section" id="publications">
+<section class="section pubs-top" id="publications">
   <div class="wrap narrow">
     <p class="meta pub-note">* Corresponding author; <u>Underline</u> indicates a mentee.</p>
     {% assign pub_sections = "journal|Selected Journal Articles,conference|Selected Conference Papers,chapter|Book Chapters,other|Other Scholarly Work" | split: "," %}
@@ -22,7 +14,7 @@ description: "Publications of Dr. Jing Yan, Tennessee State University: journal 
     {% assign sec_pubs = site.data.publications | where: "type", parts[0] %}
     {% if sec_pubs.size > 0 %}
     <div class="pub-section" id="{{ parts[0] }}">
-      <h2 class="pub-section-title">{{ parts[1] }}</h2>
+      {% if forloop.first %}<h1 class="pub-section-title">{{ parts[1] }}</h1>{% else %}<h2 class="pub-section-title">{{ parts[1] }}</h2>{% endif %}
       {% assign by_year = sec_pubs | group_by: "year" | sort: "name" | reverse %}
       <ol class="pub-list">
         {% for group in by_year %}{% for pub in group.items %}{% include publication.html pub=pub %}{% endfor %}{% endfor %}

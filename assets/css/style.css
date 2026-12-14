@@ -450,3 +450,29 @@ a.tag:hover { background: #d7e5f3; }
 .research-top h1.section-title { font-size: 1.55rem; margin-bottom: 1rem; }
 .research-projects { padding: 28px 0 36px; }
 .research-projects .section-title { margin-bottom: 1rem; }
+
+/* Site-wide tighter spacing (2026-12-14) */
+body { line-height: 1.55; }
+.section { padding: 36px 0; }
+.section-tight { padding: 28px 0; }
+.section-title { font-size: 1.35rem; margin-bottom: 1rem; }
+.grid { gap: 16px; }
+.card { padding: 18px; }
+.header-inner { height: 60px; }
+.site-footer { padding: 20px 0; }
+.cta { padding: 24px 0; }
+.cta p { font-size: 1.15rem; }
+.pubs-top { padding: 26px 0 36px; }
+.pub { padding: 10px 0; }
+.pub-meta { display: none; }
+.cite { line-height: 1.5; }
+.pub-note { margin: 0 0 .6rem; font-size: .88rem; }
+.pub-section-title { font-size: 1.25rem; margin-bottom: .4rem; }
+.pub-section + .pub-section { margin-top: 1.6rem; }
+.proj-group { margin: 1rem 0 .4rem; }
+.proj-rows li { padding: 9px 16px; }
+.contact-list li { padding: 7px 0; }
+.people-box { padding: 16px 18px; }
+.gallery { gap: 14px; }
+.page-head + .section, .page-head + .section-tight { padding-top: 22px; }
+@media (max-width: 860px) { .section { padding: 28px 0; } .section-tight { padding: 22px 0; } }
