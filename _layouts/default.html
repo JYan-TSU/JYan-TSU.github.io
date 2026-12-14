@@ -26,7 +26,7 @@
     "name": "{{ p.short_name }}",
     "honorificPrefix": "Dr.",
     "jobTitle": "{{ p.title }}",
-    "affiliation": { "@type": "CollegeOrUniversity", "name": "{{ p.institution }}" },
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "{{ p.institution }}", "department": { "@type": "Organization", "name": "{{ p.college }}" } },
     "knowsAbout": [{% for i in site.data.research.interests %}"{{ i.name }}"{% unless forloop.last %}, {% endunless %}{% endfor %}],
     "description": "{{ p.statement | strip_newlines | escape }}"
     {%- assign same = p.links | where_exp: "l", "l.url != ''" -%}
@@ -77,7 +77,7 @@
       <div>
         <strong>{{ p.name }}</strong><br>
         {{ p.title }}<br>
-        {{ p.institution }}
+        {{ p.college }}, {{ p.institution }}
       </div>
       <div class="footer-links">
         {% for l in p.links %}{% if l.url != "" %}<a href="{{ l.url }}">{{ l.label }}</a>{% endif %}{% endfor %}

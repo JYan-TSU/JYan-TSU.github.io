@@ -2,7 +2,7 @@
 layout: default
 title: Contact
 permalink: /contact/
-description: "Contact Dr. Jing Yan, Research Associate Professor of Engineering Education at Tennessee State University, about research collaboration and student research opportunities."
+description: "Contact Dr. Jing Yan, Research Associate Professor of Engineering Education, College of Engineering, Tennessee State University, about research collaboration and student research opportunities."
 ---
 {% assign p = site.data.profile %}
 <section class="page-head">
@@ -16,7 +16,7 @@ description: "Contact Dr. Jing Yan, Research Associate Professor of Engineering 
   <div class="wrap contact-grid">
     <div class="card contact-card">
       <h2>{{ p.name }}</h2>
-      <p class="meta">{{ p.title }}<br>{{ p.institution }}</p>
+      <p class="meta">{{ p.title }}<br>{{ p.college }}, {{ p.institution }}</p>
       <ul class="contact-list">
         <li>{% include icon.html name="mail" %}<span><span class="label">Email</span><br>{% if p.contact.email contains "@" %}<a href="mailto:{{ p.contact.email }}">{{ p.contact.email }}</a>{% else %}{{ p.contact.email }}{% endif %}</span></li>
         <li>{% include icon.html name="phone" %}<span><span class="label">Phone</span><br>{{ p.contact.phone }}</span></li>

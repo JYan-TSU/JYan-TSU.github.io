@@ -2,7 +2,7 @@
 layout: default
 title: Biography
 permalink: /biography/
-description: "Biography of Dr. Jing Yan, Research Associate Professor of Engineering Education at Tennessee State University: current position and academic background."
+description: "Biography of Dr. Jing Yan, Research Associate Professor of Engineering Education, College of Engineering, Tennessee State University: current position and academic background."
 ---
 {% assign p = site.data.profile %}
 <section class="page-head">
@@ -17,14 +17,14 @@ description: "Biography of Dr. Jing Yan, Research Associate Professor of Enginee
     <aside class="profile-card">
       {% include avatar.html photo=p.photo dir="/assets/img/" alt="Portrait of Dr. Jing Yan" %}
       <h2>{{ p.name }}</h2>
-      <p>{{ p.title }}<br>{{ p.institution }}</p>
+      <p>{{ p.title }}<br>{{ p.college }}, {{ p.institution }}</p>
     </aside>
 
     <div class="prose">
       {% for para in p.bio %}<p>{{ para }}</p>{% endfor %}
 
       <h2>Current Position</h2>
-      <p><strong>{{ p.title }}</strong><br>{{ p.institution }}</p>
+      <p><strong>{{ p.title }}</strong><br>{{ p.college }}, {{ p.institution }}</p>
 
       <h2>Academic Background</h2>
       <ul class="edu">

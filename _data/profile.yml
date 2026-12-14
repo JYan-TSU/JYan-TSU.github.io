@@ -7,6 +7,7 @@
 name: "Dr. Jing Yan"
 short_name: "Jing Yan"
 title: "Research Associate Professor of Engineering Education"
+college: "College of Engineering"
 institution: "Tennessee State University"
 
 statement: >-
@@ -27,7 +28,7 @@ contact:
   # Create a free form at https://formspree.io, then paste its address
   # here (e.g. "https://formspree.io/f/abcdwxyz"). Leave empty to hide the form.
   form_endpoint: ""
-  department: "[ADD: department or center name]"
+  department: "College of Engineering"
   address: "[ADD: mailing address], Tennessee State University, Nashville, TN"
 
 # External profiles. Add more later (e.g. Google Scholar, LinkedIn) as label/url pairs.
@@ -47,8 +48,8 @@ education:
 # Biography paragraphs (Biography page).
 bio:
   - >-
-    Dr. Jing Yan is a Research Associate Professor of Engineering Education at Tennessee
-    State University. Dr. Yan's research focuses on the intersection of artificial
+    Dr. Jing Yan is a Research Associate Professor of Engineering Education in the
+    College of Engineering at Tennessee State University. Dr. Yan's research focuses on the intersection of artificial
     intelligence, learning analytics, and STEM education, with an emphasis on
     understanding and improving student learning and success in higher education.
 
