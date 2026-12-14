@@ -55,3 +55,13 @@ bio:
     intelligence, learning analytics, and STEM education, with an emphasis on
     understanding and improving student learning and success in higher education.
 
+# Service and recognition (Home page). Leave a list empty ([]) to hide it.
+service:
+  - text: "Editorial Board Member, Frontiers"
+    url: "http://www.frontiersj.org/editorial-team"
+  - text: "Panel Reviewer, National Science Foundation (NSF)"
+    url: ""
+  - text: "Peer Reviewer: European Journal of Education; Heliyon; International Journal of Educational Development; Journal for STEM Education Research"
+    url: ""
+awards:
+  - text: "Faculty Excellence Award in Service, College of Engineering, Tennessee State University, 2025"

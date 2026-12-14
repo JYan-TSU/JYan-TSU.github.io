@@ -43,3 +43,22 @@ title: Home
     </div>
   </div>
 </section>
+
+{% if p.service.size > 0 or p.awards.size > 0 %}
+<section class="section section-alt section-tight home-service">
+  <div class="wrap home-info">
+    {% if p.service.size > 0 %}
+    <div>
+      <p class="eyebrow">Professional Service</p>
+      <ul class="plain-list">{% for x in p.service %}<li>{% if x.url and x.url != "" %}<a href="{{ x.url }}">{{ x.text }}</a>{% else %}{{ x.text }}{% endif %}</li>{% endfor %}</ul>
+    </div>
+    {% endif %}
+    {% if p.awards.size > 0 %}
+    <div>
+      <p class="eyebrow">Honors</p>
+      <ul class="plain-list">{% for x in p.awards %}<li>{{ x.text }}</li>{% endfor %}</ul>
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endif %}
