@@ -111,7 +111,7 @@ visitors:
     focus: "AI-enhanced learning analytics in STEM education"
     website: ""
     photo: ""
-    areas: [ai, analytics]
+    areas: [ai]
 
 # Team activity photos (Team page). Put files in assets/img/activities/.
 gallery:

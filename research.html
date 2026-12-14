@@ -26,6 +26,7 @@ description: "Research by Dr. Jing Yan at Tennessee State University on AI in ed
         {% else %}
         <p>{{ t.text }}</p>
         {% endif %}
+        {% if t.members and t.members.size > 0 %}<p class="area-members"><span class="label">Team members:</span> {{ t.members | join: ", " }}</p>{% endif %}
       </article>
       {% endfor %}
     </div>

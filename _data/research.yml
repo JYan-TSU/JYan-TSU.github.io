@@ -33,7 +33,7 @@ interests:
     text: "Understanding and improving student learning and success in higher education."
 
 # ---------------------------------------------------------------
-# RESEARCH THEMES (Research page). The id is used to tag projects
+# RESEARCH THEMES (Research page). members: names shown under each area (optional). The id is used to tag projects
 # in projects.yml so they can be filtered.
 # ---------------------------------------------------------------
 themes:
@@ -42,6 +42,7 @@ themes:
     icon: ai
     text: "Research involving AI applications for teaching, learning, student performance, and educational decision-making."
     topics: []
+    members: ["Hanwen Cao"]
   - id: analytics
     name: "Learning Analytics"
     icon: analytics
@@ -52,6 +53,7 @@ themes:
       - "Student performance"
       - "Early identification of academic challenges"
       - "Data-informed interventions"
+    members: ["Li Yang", "Hanwen Cao"]
   - id: stem
     name: "STEM and Engineering Education"
     icon: engineering
