@@ -21,15 +21,10 @@ photo: "headshot.jpg"
 
 
 contact:
-  email: "[ADD: email address]"
-  phone: "[ADD: office phone]"
-  office: "[ADD: office building and room]"
-  # Contact form: GitHub Pages cannot receive form messages by itself.
-  # Create a free form at https://formspree.io, then paste its address
-  # here (e.g. "https://formspree.io/f/abcdwxyz"). Leave empty to hide the form.
-  form_endpoint: ""
+  email: "jyan@tnstate.edu"
+  phone: "(615) 963-5400"
   department: "College of Engineering"
-  address: "[ADD: mailing address], Tennessee State University, Nashville, TN"
+  address: "3500 John A. Merritt Blvd, Nashville, TN 37209"
 
 # External profiles. Add more later (e.g. Google Scholar, LinkedIn) as label/url pairs.
 links:
