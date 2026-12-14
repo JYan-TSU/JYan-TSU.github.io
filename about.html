@@ -18,7 +18,6 @@ description: "Academic profile of Dr. Jing Yan, Research Associate Professor of 
       {% include avatar.html photo=p.photo dir="/assets/img/" alt="Portrait of Dr. Jing Yan" %}
       <h2>{{ p.name }}</h2>
       <p>{{ p.title }}<br>{{ p.institution }}</p>
-      <a class="btn btn-primary btn-block" href="{{ p.cv | relative_url }}">{% include icon.html name="download" %} Download CV</a>
       <ul class="profile-links">
         {% for l in p.links %}
         <li>{% if l.url != "" %}<a href="{{ l.url }}">{{ l.label }}</a>{% else %}{{ l.label }} <span>[ADD: link]</span>{% endif %}</li>

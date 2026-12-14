@@ -13,7 +13,6 @@ All content lives in plain-text files in `_data/`. You rarely need to touch the 
 | Projects and funding | `_data/projects.yml` |
 | Publications | `_data/publications.yml` |
 | Team members, visiting scholars and visiting students | `_data/team.yml` |
-| CV | Replace `assets/cv/Jing_Yan_CV.pdf` (keep the file name) |
 | Headshot | Add the image to `assets/img/`, then set `photo:` in `profile.yml` |
 | Team photos | Add images to `assets/img/team/`, then set `photo:` for that person |
 

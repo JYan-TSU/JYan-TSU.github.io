@@ -351,3 +351,8 @@ a.tag:hover { background: #d7e5f3; }
 .area-chip { display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border: 1px solid var(--line); border-radius: 99px; background: #fff; color: var(--ink); font-weight: 500; text-decoration: none; transition: border-color .15s, color .15s; }
 .area-chip:hover { border-color: var(--accent); color: var(--accent); }
 .area-chip .icon { width: 20px; height: 20px; color: var(--accent); }
+
+/* Rectangular portrait for the headshot (Home and About) */
+.hero-photo .avatar { width: 260px; height: 325px; border-radius: 14px; }
+.profile-card .avatar { width: 200px; height: 250px; border-radius: 12px; }
+@media (max-width: 860px) { .hero-photo .avatar { width: 160px; height: 200px; } }

@@ -18,8 +18,6 @@ statement: >-
 # Leave empty to show a neutral placeholder.
 photo: "headshot.jpg"
 
-# CV: replace assets/cv/Jing_Yan_CV.pdf with your current CV (keep the same file name).
-cv: "/assets/cv/Jing_Yan_CV.pdf"
 
 contact:
   email: "[ADD: email address]"

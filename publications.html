@@ -14,7 +14,6 @@ description: "Publications and research funding of Dr. Jing Yan, Tennessee State
     <div class="actions">
       {% if scholar.url != "" %}<a class="btn" href="{{ scholar.url }}">Google Scholar</a>{% endif %}
       {% if orcid.url != "" %}<a class="btn" href="{{ orcid.url }}">ORCID</a>{% endif %}
-      <a class="btn" href="{{ p.cv | relative_url }}">{% include icon.html name="download" %} Full CV</a>
       <a class="btn" href="#funding">Research Funding</a>
     </div>
   </div>

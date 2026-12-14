@@ -13,7 +13,6 @@ title: Home
       <div class="actions">
         <a class="btn btn-primary" href="{{ '/research/' | relative_url }}">Research</a>
         <a class="btn" href="{{ '/publications/' | relative_url }}">Publications</a>
-        <a class="btn" href="{{ p.cv | relative_url }}">{% include icon.html name="download" %} CV</a>
         <a class="btn" href="{{ '/contact/' | relative_url }}">Contact</a>
       </div>
     </div>
@@ -27,7 +26,8 @@ title: Home
   <div class="wrap">
     <p class="eyebrow">Research Areas</p>
     <div class="area-chips">
-      {% for t in site.data.research.themes %}
+      {% assign home_themes = site.data.research.themes | where_exp: "t", "t.id != 'hbcu'" %}
+      {% for t in home_themes %}
       <a class="area-chip" href="{{ '/research/' | relative_url }}#theme-{{ t.id }}">{% include icon.html name=t.icon %}<span>{{ t.name }}</span></a>
       {% endfor %}
     </div>

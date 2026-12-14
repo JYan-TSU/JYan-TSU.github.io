@@ -3,7 +3,7 @@
 <head>
   {%- assign p = site.data.profile -%}
   {%- if page.url == "/" -%}
-    {%- capture page_title -%}{{ p.name }} | STEM Education Research | {{ p.institution }}{%- endcapture -%}
+    {%- capture page_title -%}{{ p.name }} | Engineering Education Research | {{ p.institution }}{%- endcapture -%}
   {%- else -%}
     {%- capture page_title -%}{{ page.title }} | {{ p.name }}, {{ p.institution }}{%- endcapture -%}
   {%- endif -%}
@@ -49,7 +49,7 @@
     <div class="wrap header-inner">
       <a class="brand" href="{{ '/' | relative_url }}">
         <span class="brand-name">{{ p.name }}</span>
-        <span class="brand-sub">STEM Education · {{ p.institution }}</span>
+        <span class="brand-sub">Engineering Education · {{ p.institution }}</span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <span></span><span></span><span></span>
@@ -60,7 +60,6 @@
           {% assign parts = item | split: "|" %}
           <a href="{{ parts[1] | relative_url }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a>
         {% endfor %}
-        <a class="nav-cv" href="{{ p.cv | relative_url }}">{% include icon.html name="download" %} CV</a>
       </nav>
     </div>
   </header>
@@ -82,7 +81,6 @@
       </div>
       <div class="footer-links">
         {% for l in p.links %}{% if l.url != "" %}<a href="{{ l.url }}">{{ l.label }}</a>{% endif %}{% endfor %}
-        <a href="{{ p.cv | relative_url }}">CV (PDF)</a>
         <a href="{{ '/contact/' | relative_url }}">Contact</a>
       </div>
       <div class="footer-meta">© {{ site.time | date: "%Y" }} {{ p.short_name }} · Last updated {{ site.time | date: "%B %Y" }}</div>
