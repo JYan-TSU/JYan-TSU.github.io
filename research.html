@@ -2,83 +2,60 @@
 layout: default
 title: Research
 permalink: /research/
-description: "Research by Dr. Jing Yan at Tennessee State University on AI in education, learning analytics, STEM and engineering education, and HBCU STEM education, with current and completed research projects."
+description: "Research by Dr. Jing Yan at Tennessee State University on AI in education, learning analytics, and STEM and engineering education, with current and completed research projects."
 ---
-{% assign team = site.data.team %}
-{% assign people = team.faculty | concat: team.graduate | concat: team.undergraduate | concat: team.collaborators | concat: team.visitors %}
-<section class="page-head">
+<section class="page-head page-head-compact">
   <div class="wrap">
     <p class="eyebrow">Research</p>
-    <h1>Research Themes and Projects</h1>
-    <p class="lead">{{ site.data.profile.statement }}</p>
-    <ol class="agenda agenda-inline" aria-label="Research agenda">
-      {% for step in site.data.research.agenda %}<li>{{ step }}</li>{% endfor %}
-    </ol>
+    <h1>Research Areas and Projects</h1>
   </div>
 </section>
 
-<section class="section">
+<section class="section section-tight">
   <div class="wrap">
-    <h2 class="section-title">Research Themes</h2>
-    <div class="theme-list">
+    <h2 class="section-title">Research Areas</h2>
+    <div class="grid grid-3 area-cards">
       {% for t in site.data.research.themes %}
-      {% assign t_projects = site.data.projects | where_exp: "x", "x.areas contains t.id" %}
-      {% assign t_pubs = site.data.publications | where_exp: "x", "x.areas contains t.id" %}
-      {% assign t_people = people | where_exp: "x", "x.areas contains t.id" %}
-      <article class="card theme" id="theme-{{ t.id }}">
-        <div class="theme-main">
+      <article class="card area-card" id="theme-{{ t.id }}">
+        <div class="area-card-head">
           <div class="icon-wrap">{% include icon.html name=t.icon %}</div>
           <h3>{{ t.name }}</h3>
-          <p>{{ t.text }}</p>
-          {% if t.topics.size > 0 %}
-          <ul class="topics">{% for topic in t.topics %}<li>{{ topic }}</li>{% endfor %}</ul>
-          {% endif %}
         </div>
-        <div class="theme-links">
-          <div>
-            <h4>Related projects</h4>
-            {% if t_projects.size > 0 %}
-            <ul>{% for x in t_projects %}<li><a href="#{{ x.id }}">{{ x.title }}</a></li>{% endfor %}</ul>
-            {% else %}<p class="meta">Information coming soon</p>{% endif %}
-          </div>
-          <div>
-            <h4>Related publications</h4>
-            {% if t_pubs.size > 0 %}
-            <p><a href="{{ '/publications/' | relative_url }}#area-{{ t.id }}">{{ t_pubs.size }} publication{% if t_pubs.size != 1 %}s{% endif %} in this area</a></p>
-            {% else %}<p class="meta">Information coming soon</p>{% endif %}
-          </div>
-          <div>
-            <h4>Research team</h4>
-            {% if t_people.size > 0 %}
-            <p>{% for x in t_people %}<a href="{{ '/team/' | relative_url }}">{{ x.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
-            {% else %}<p class="meta">Information coming soon</p>{% endif %}
-          </div>
-        </div>
+        {% if t.topics.size > 0 %}
+        <ul class="topic-tags">{% for topic in t.topics %}<li>{{ topic }}</li>{% endfor %}</ul>
+        {% else %}
+        <p>{{ t.text }}</p>
+        {% endif %}
       </article>
       {% endfor %}
     </div>
   </div>
 </section>
 
-<section class="section section-alt" id="projects">
+<section class="section section-alt section-tight" id="projects">
   <div class="wrap">
     <h2 class="section-title">Research Projects</h2>
-    <div class="filters" role="group" aria-label="Filter projects">
-      <div class="filter-row">
-        <span class="filter-label">Area</span>
-        <button class="chip is-active" data-filter="area" data-value="all">All</button>
-        {% for t in site.data.research.themes %}<button class="chip" data-filter="area" data-value="{{ t.id }}">{{ t.name }}</button>{% endfor %}
-      </div>
-      <div class="filter-row">
-        <span class="filter-label">Status</span>
-        <button class="chip is-active" data-filter="status" data-value="all">All</button>
-        <button class="chip" data-filter="status" data-value="current">Current</button>
-        <button class="chip" data-filter="status" data-value="completed">Completed</button>
-      </div>
-    </div>
-    <div class="project-list">
-      {% for proj in site.data.projects %}{% include project-card.html project=proj mode="full" %}{% endfor %}
-    </div>
-    <p class="empty-msg" hidden>No projects match these filters.</p>
+    {% assign groups = "current|Current,completed|Completed" | split: "," %}
+    {% for g in groups %}
+    {% assign parts = g | split: "|" %}
+    {% assign list = site.data.projects | where: "status", parts[0] %}
+    {% if list.size > 0 %}
+    <h3 class="proj-group">{{ parts[1] }} <span class="meta">({{ list.size }})</span></h3>
+    <ul class="proj-rows">
+      {% for p in list %}
+      <li id="{{ p.id }}">
+        <div class="proj-title">{% if p.url != "" %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</div>
+        <div class="proj-meta">
+          <span>{% include role.html project=p %}</span>
+          <span>{{ p.agency }}{% if p.award != "" %} {{ p.award }}{% endif %}</span>
+          <span>{{ p.start }}–{{ p.end }}</span>
+          {% if p.amount != "" %}<span>{{ p.amount }}</span>{% endif %}
+          {% if p.role != "pi" %}<span>PI: {{ p.pi }}</span>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+    {% endfor %}
   </div>
 </section>

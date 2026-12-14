@@ -1,20 +1,19 @@
 ---
 layout: default
-title: Publications & Funding
+title: Publications
 permalink: /publications/
-description: "Publications and research funding of Dr. Jing Yan, Tennessee State University: journal articles, conference papers, and funded projects in AI in education, learning analytics, and STEM education."
+description: "Publications of Dr. Jing Yan, Tennessee State University: journal articles and conference papers in AI in education, learning analytics, and STEM and engineering education."
 ---
 {% assign p = site.data.profile %}
 {% assign scholar = p.links | where: "label", "Google Scholar" | first %}
 {% assign orcid = p.links | where: "label", "ORCID" | first %}
 <section class="page-head">
   <div class="wrap">
-    <p class="eyebrow">Publications &amp; Funding</p>
-    <h1>Publications and Research Funding</h1>
+    <p class="eyebrow">Publications</p>
+    <h1>Publications</h1>
     <div class="actions">
       {% if scholar and scholar.url != "" %}<a class="btn" href="{{ scholar.url }}">Google Scholar</a>{% endif %}
       {% if orcid and orcid.url != "" %}<a class="btn" href="{{ orcid.url }}">ORCID</a>{% endif %}
-      <a class="btn" href="#funding">Research Funding</a>
     </div>
   </div>
 </section>
@@ -70,34 +69,5 @@ description: "Publications and research funding of Dr. Jing Yan, Tennessee State
     {% endif %}
     {% endfor %}
     <p class="pub-empty meta" hidden>No publications match these filters.</p>
-  </div>
-</section>
-
-<section class="section section-alt" id="funding">
-  <div class="wrap narrow">
-    <h2 class="section-title">Research Funding</h2>
-    <div class="filters" role="group" aria-label="Filter funded projects">
-      <div class="filter-row">
-        <button class="chip is-active" data-grant-status="all">All</button>
-        <button class="chip" data-grant-status="current">Current</button>
-        <button class="chip" data-grant-status="completed">Completed</button>
-      </div>
-      <div class="selects">
-        <label>Funding agency
-          <select id="grant-agency"><option value="all">All agencies</option></select>
-        </label>
-        <label>Year
-          <select id="grant-year"><option value="all">All years</option></select>
-        </label>
-      </div>
-    </div>
-    <div class="grant-list">
-      {% assign funded = site.data.projects | where: "funded", true %}
-      {% assign current = funded | where: "status", "current" %}
-      {% assign done = funded | where: "status", "completed" %}
-      {% for proj in current %}{% include project-card.html project=proj mode="funding" %}{% endfor %}
-      {% for proj in done %}{% include project-card.html project=proj mode="funding" %}{% endfor %}
-    </div>
-    <p class="grant-empty meta" hidden>No funded projects match these filters.</p>
   </div>
 </section>
