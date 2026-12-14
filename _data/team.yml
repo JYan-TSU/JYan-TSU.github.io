@@ -19,7 +19,7 @@ research_assistants:
 # External research collaborators (other institutions).
 collaborators:
   - name: "Dr. Kaiqi Xiong"
-    detail: "Professor of Computer Science, University of South Florida; Co-PI"
+    detail: "Professor of Computer Science, University of South Florida"
 
 # Visiting scholars and visiting students who spent time with the team.
 #   type:     scholar or student

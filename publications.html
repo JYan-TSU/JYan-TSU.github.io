@@ -7,11 +7,10 @@ description: "Publications of Dr. Jing Yan, Tennessee State University: journal 
 {% assign p = site.data.profile %}
 {% assign scholar = p.links | where: "label", "Google Scholar" | first %}
 {% assign orcid = p.links | where: "label", "ORCID" | first %}
-<section class="page-head">
+<section class="page-head page-head-row">
   <div class="wrap">
-    <p class="eyebrow">Publications</p>
     <h1>Publications</h1>
-    <div class="actions">
+    <div class="actions head-actions">
       {% if scholar and scholar.url != "" %}<a class="btn" href="{{ scholar.url }}">Google Scholar</a>{% endif %}
       {% if orcid and orcid.url != "" %}<a class="btn" href="{{ orcid.url }}">ORCID</a>{% endif %}
     </div>
