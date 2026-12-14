@@ -322,3 +322,32 @@ a.tag:hover { background: #d7e5f3; }
 .pub-section-title { font-size: 1.25rem; padding-bottom: .4rem; border-bottom: 2px solid var(--accent-soft); margin-bottom: 1rem; }
 .pub-section .year { font-size: 1.05rem; }
 .pub-section-title { font-size: 1.35rem; color: var(--ink); }
+
+/* Simplified home page */
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.area { text-align: center; padding: 24px 18px; }
+.area .icon-wrap { margin: 0 auto 12px; }
+.area h3 { font-size: 1rem; margin: 0; }
+.home-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+.home-list { list-style: none; padding: 0; margin: 0; }
+.home-list li { padding: 14px 0; border-bottom: 1px solid var(--line, #e3e8ee); }
+.home-list li:last-child { border-bottom: 0; }
+.home-list a, .home-list-title { font-weight: 600; color: var(--ink); text-decoration: none; display: block; line-height: 1.4; }
+.home-list a:hover { color: var(--accent); }
+.home-list .meta { margin-top: 4px; font-size: .9rem; }
+@media (max-width: 860px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .home-cols { grid-template-columns: 1fr; gap: 32px; }
+}
+
+/* Team activity photos */
+.gallery-item { margin: 0; }
+.gallery-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; }
+.gallery-item figcaption { margin-top: 8px; font-size: .9rem; color: var(--muted); }
+
+/* Minimal home: research area chips */
+.home-areas { padding-top: 40px; padding-bottom: 64px; }
+.area-chips { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+.area-chip { display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border: 1px solid var(--line); border-radius: 99px; background: #fff; color: var(--ink); font-weight: 500; text-decoration: none; transition: border-color .15s, color .15s; }
+.area-chip:hover { border-color: var(--accent); color: var(--accent); }
+.area-chip .icon { width: 20px; height: 20px; color: var(--accent); }
