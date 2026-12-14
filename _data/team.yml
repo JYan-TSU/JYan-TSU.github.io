@@ -13,6 +13,8 @@ faculty:
 research_assistants:
   - name: "Yanqing Lou"
     detail: "M.S. in Computer Science, Northeastern University"
+  - name: "William Guo"
+    detail: "High school student"
 
 # External research collaborators (other institutions).
 collaborators: []
