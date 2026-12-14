@@ -48,10 +48,7 @@ description: "Research by Dr. Jing Yan at Tennessee State University on AI in ed
         <div class="proj-title">{% if p.url != "" %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</div>
         <div class="proj-meta">
           <span>{% include role.html project=p %}</span>
-          <span>{{ p.agency }}{% if p.award != "" %} {{ p.award }}{% endif %}</span>
-          <span>{{ p.start }}–{{ p.end }}</span>
-          {% if p.amount != "" %}<span>{{ p.amount }}</span>{% endif %}
-          {% if p.role != "pi" %}<span>PI: {{ p.pi }}</span>{% endif %}
+          <span>{{ p.agency }}</span>
         </div>
       </li>
       {% endfor %}
