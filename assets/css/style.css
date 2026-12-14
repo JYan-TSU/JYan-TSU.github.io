@@ -470,3 +470,6 @@ body { line-height: 1.55; }
 .page-head + .section, .page-head + .section-tight { padding-top: 22px; }
 @media (max-width: 860px) { .section { padding: 28px 0; } .section-tight { padding: 22px 0; } }
 .cite .pub-title { font-weight: 400; }
+.area-card .topic-tags { display: flex; flex-direction: column; align-items: flex-start; }
+.proj-title { font-weight: 400; }
+.proj-rows .role, .proj-rows strong { font-weight: 400; }
