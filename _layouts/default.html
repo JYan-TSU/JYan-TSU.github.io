@@ -48,11 +48,11 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <div class="brand-wrap">
-        <a class="brand" href="{{ '/' | relative_url }}">
-          <span class="brand-name">{{ p.name }}</span>
-          <span class="brand-sub">Engineering Education · {{ p.institution }}</span>
-        </a>
-        <div class="brand-links">{% for l in p.links %}{% if l.url != "" %}<a href="{{ l.url }}">{{ l.label }}</a>{% endif %}{% endfor %}</div>
+        <div class="brand-line">
+          <a class="brand-name" href="{{ '/' | relative_url }}">{{ p.name }}</a>
+          <span class="brand-links">{% for l in p.links %}{% if l.url != "" %}<a href="{{ l.url }}">{{ l.label }}</a>{% endif %}{% endfor %}</span>
+        </div>
+        <span class="brand-sub">Engineering Education · {{ p.institution }}</span>
       </div>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <span></span><span></span><span></span>

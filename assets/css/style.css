@@ -476,3 +476,12 @@ body { line-height: 1.55; }
 .gallery { gap: 14px; }
 .page-head + .section, .page-head + .section-tight { padding-top: 22px; }
 @media (max-width: 860px) { .section { padding: 28px 0; } .section-tight { padding: 22px 0; } }
+
+/* Header: name + small profile links on one line, label below (2026-12-14) */
+.brand-wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; line-height: 1.2; }
+.brand-line { display: flex; align-items: baseline; gap: 14px; }
+.brand-name { text-decoration: none; }
+.brand-links { display: inline-flex; gap: 12px; }
+.brand-links a { font-size: .74rem; font-weight: 500; padding: 0; border: 0; border-radius: 0; background: none; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.brand-links a:hover { color: var(--navy); }
+@media (max-width: 860px) { .brand-sub { display: block; font-size: .68rem; } .brand-line { gap: 10px; } .brand-links { gap: 10px; } .brand-links a { font-size: .7rem; } }
