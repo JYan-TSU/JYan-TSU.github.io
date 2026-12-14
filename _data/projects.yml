@@ -129,27 +129,6 @@
   url: ""
   description: "This project develops and implements a Project-Oriented CDIO (Conceive, Design, Implement, Operate) approach that uses augmented reality (AR) technology in STEM courses at HBCUs, with a focus on situated and personalized learning experiences."
 
-- id: tn-oer-cycle4
-  title: "[ADD: Project title]"
-  agency: "Tennessee Open Education"
-  program: "Cycle 4 OER Grant"
-  award: ""
-  role: co-pi
-  role_other: ""
-  pi: "Kang Du"
-  co_pis: ""
-  collaborators: ""
-  amount: "$30,000"
-  start: "2024"
-  end: "2025"
-  status: completed
-  areas: []
-  funded: true
-  featured: false
-  funding_highlight: false
-  url: ""
-  description: ""
-
 - id: nsf-s-stem-hub
   title: "S-STEM Organizational Partnerships Research Hub"
   agency: "National Science Foundation (NSF)"
@@ -205,7 +184,7 @@
   amount: "$2,250,000"
   start: "2023"
   end: "2028"
-  status: current
+  status: completed
   areas: [stem, hbcu]
   funded: true
   featured: false
@@ -226,7 +205,7 @@
   amount: "$800,000"
   start: "2024"
   end: "2026"
-  status: current
+  status: completed
   areas: []
   funded: true
   featured: false
@@ -268,7 +247,7 @@
   amount: "$1,000,000"
   start: "2021"
   end: "2026"
-  status: current
+  status: completed
   areas: [stem]
   funded: true
   featured: false
