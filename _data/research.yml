@@ -42,7 +42,7 @@ themes:
     icon: ai
     text: "Research involving AI applications for teaching, learning, student performance, and educational decision-making."
     topics: []
-    members: ["Hanwen Cao"]
+    members: ["Yanqing Lou", "Hanwen Cao"]
   - id: analytics
     name: "Learning Analytics"
     icon: analytics
