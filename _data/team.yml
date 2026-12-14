@@ -6,9 +6,9 @@
 
 faculty:
   - name: "Dr. Lin Li"
-    detail: ""
+    detail: "Professor of Civil Engineering; Dean, College of Engineering, Tennessee State University"
   - name: "Dr. Shihui Liu"
-    detail: ""
+    detail: "Assistant Professor of Civil Engineering, College of Engineering, Tennessee State University"
 
 research_assistants:
   - name: "Yanqing Lou"
