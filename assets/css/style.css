@@ -469,3 +469,4 @@ body { line-height: 1.55; }
 .gallery { gap: 14px; }
 .page-head + .section, .page-head + .section-tight { padding-top: 22px; }
 @media (max-width: 860px) { .section { padding: 28px 0; } .section-tight { padding: 22px 0; } }
+.cite .pub-title { font-weight: 400; }
