@@ -55,7 +55,7 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Main">
-        {% assign nav = "Home|/,Research|/research/,Team|/team/,Publications|/publications/,Contact|/contact/" | split: "," %}
+        {% assign nav = "Home|/,Research|/research/,Publications|/publications/,Team|/team/,Contact|/contact/" | split: "," %}
         {% for item in nav %}
           {% assign parts = item | split: "|" %}
           <a href="{{ parts[1] | relative_url }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a>
