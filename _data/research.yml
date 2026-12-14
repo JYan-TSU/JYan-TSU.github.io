@@ -53,7 +53,7 @@ themes:
       - "Student performance"
       - "Early identification of academic challenges"
       - "Data-informed interventions"
-    members: ["Li Yang", "Hanwen Cao"]
+    members: ["Li Yang", "Hanwen Cao", "Tong Wu"]
   - id: stem
     name: "STEM and Engineering Education"
     icon: engineering
