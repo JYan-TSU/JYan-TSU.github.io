@@ -16,7 +16,7 @@ statement: >-
 
 # Headshot: put the file in assets/img/ and write its name here, e.g. "headshot.jpg".
 # Leave empty to show a neutral placeholder.
-photo: ""
+photo: "headshot.jpg"
 
 # CV: replace assets/cv/Jing_Yan_CV.pdf with your current CV (keep the same file name).
 cv: "/assets/cv/Jing_Yan_CV.pdf"
