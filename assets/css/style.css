@@ -437,3 +437,10 @@ a.tag:hover { background: #d7e5f3; }
 .head-actions .btn { padding: 6px 14px; font-size: .9rem; }
 .page-head + .section, .page-head + .section-tight { padding-top: 28px; }
 @media (max-width: 860px) { .page-head, .page-head-compact { padding: 18px 0 14px; } .page-head h1 { font-size: 1.5rem; } }
+
+/* Scholar / ORCID links beside the name in the header (2026-12-14) */
+.brand-wrap { display: flex; align-items: center; gap: 18px; }
+.brand-links { display: flex; gap: 6px; }
+.brand-links a { font-size: .78rem; font-weight: 500; color: var(--accent); text-decoration: none; padding: 3px 10px; border: 1px solid var(--line); border-radius: 99px; background: #fff; white-space: nowrap; }
+.brand-links a:hover { border-color: var(--accent); }
+@media (max-width: 860px) { .brand-wrap { gap: 10px; } .brand-links a { font-size: .72rem; padding: 2px 8px; } }

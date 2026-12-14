@@ -47,10 +47,13 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}">
-        <span class="brand-name">{{ p.name }}</span>
-        <span class="brand-sub">Engineering Education · {{ p.institution }}</span>
-      </a>
+      <div class="brand-wrap">
+        <a class="brand" href="{{ '/' | relative_url }}">
+          <span class="brand-name">{{ p.name }}</span>
+          <span class="brand-sub">Engineering Education · {{ p.institution }}</span>
+        </a>
+        <div class="brand-links">{% for l in p.links %}{% if l.url != "" %}<a href="{{ l.url }}">{{ l.label }}</a>{% endif %}{% endfor %}</div>
+      </div>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -78,10 +81,6 @@
         <strong>{{ p.name }}</strong><br>
         {{ p.title }}<br>
         {{ p.college }}, {{ p.institution }}
-      </div>
-      <div class="footer-links">
-        {% for l in p.links %}{% if l.url != "" %}<a href="{{ l.url }}">{{ l.label }}</a>{% endif %}{% endfor %}
-        <a href="{{ '/contact/' | relative_url }}">Contact</a>
       </div>
       <div class="footer-meta">© {{ site.time | date: "%Y" }} {{ p.short_name }} · Last updated {{ site.time | date: "%B %Y" }}</div>
     </div>
