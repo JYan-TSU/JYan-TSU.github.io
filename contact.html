@@ -1,0 +1,68 @@
+---
+layout: default
+title: Contact
+permalink: /contact/
+description: "Contact Dr. Jing Yan, Research Associate Professor of Engineering Education at Tennessee State University, about research collaboration and student research opportunities."
+---
+{% assign p = site.data.profile %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h1>Contact</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap contact-grid">
+    <div class="card contact-card">
+      <h2>{{ p.name }}</h2>
+      <p class="meta">{{ p.title }}<br>{{ p.institution }}</p>
+      <ul class="contact-list">
+        <li>{% include icon.html name="mail" %}<span><span class="label">Email</span><br>{% if p.contact.email contains "@" %}<a href="mailto:{{ p.contact.email }}">{{ p.contact.email }}</a>{% else %}{{ p.contact.email }}{% endif %}</span></li>
+        <li>{% include icon.html name="phone" %}<span><span class="label">Phone</span><br>{{ p.contact.phone }}</span></li>
+        <li>{% include icon.html name="pin" %}<span><span class="label">Office</span><br>{{ p.contact.office }}<br>{{ p.contact.address }}</span></li>
+      </ul>
+      <ul class="profile-links">
+        {% for l in p.links %}
+        <li>{% if l.url != "" %}<a href="{{ l.url }}">{{ l.label }}</a>{% else %}{{ l.label }} <span>[ADD: link]</span>{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <div class="prose">
+      <h2>Research Collaboration</h2>
+      <p>I welcome opportunities for research collaboration, interdisciplinary projects, and mentoring students interested in STEM education, artificial intelligence, learning analytics, and related areas.</p>
+      <p>I am glad to hear from:</p>
+      <ul class="topics">
+        <li>Research collaborators</li>
+        <li>Faculty collaborators</li>
+        <li>Graduate students</li>
+        <li>Undergraduate researchers</li>
+        <li>Research and project partners</li>
+      </ul>
+      <p>Students, please include your program or major, your research interests, and a CV or résumé.</p>
+
+      <h2>Send a Message</h2>
+      {% if p.contact.form_endpoint == "" %}<p class="meta">[ADD: form service address in _data/profile.yml (see README) to turn on this form]</p>{% endif %}
+      <form class="contact-form" action="{{ p.contact.form_endpoint }}" method="POST">
+        <fieldset{% if p.contact.form_endpoint == "" %} disabled{% endif %}>
+        <label for="cf-name">Name</label>
+        <input id="cf-name" name="name" type="text" required autocomplete="name">
+        <label for="cf-email">Email</label>
+        <input id="cf-email" name="email" type="email" required autocomplete="email">
+        <label for="cf-topic">Topic</label>
+        <select id="cf-topic" name="topic">
+          <option>Research collaboration</option>
+          <option>Joining the research team (graduate)</option>
+          <option>Joining the research team (undergraduate)</option>
+          <option>Project partnership</option>
+          <option>Other</option>
+        </select>
+        <label for="cf-message">Message</label>
+        <textarea id="cf-message" name="message" rows="6" required></textarea>
+        <button class="btn btn-primary" type="submit">Send message</button>
+        </fieldset>
+      </form>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,95 @@
+---
+layout: default
+title: Home
+---
+{% assign p = site.data.profile %}
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">{{ p.institution }}</p>
+      <h1>{{ p.name }}</h1>
+      <p class="hero-title">{{ p.title }}</p>
+      <p class="lead">{{ p.statement }}</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="{{ '/research/' | relative_url }}">Research</a>
+        <a class="btn" href="{{ '/publications/' | relative_url }}">Publications</a>
+        <a class="btn" href="{{ p.cv | relative_url }}">{% include icon.html name="download" %} CV</a>
+        <a class="btn" href="{{ '/contact/' | relative_url }}">Contact</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      {% include avatar.html photo=p.photo dir="/assets/img/" alt="Portrait of Dr. Jing Yan, Tennessee State University" %}
+    </div>
+  </div>
+  <div class="wrap">
+    <ol class="agenda" aria-label="Research agenda">
+      {% for step in site.data.research.agenda %}<li>{{ step }}</li>{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-title">Research Areas</h2>
+    <div class="grid grid-3">
+      {% for i in site.data.research.interests %}
+      <a class="card interest" href="{{ '/research/' | relative_url }}{% if i.theme != '' %}#theme-{{ i.theme }}{% endif %}">
+        <div class="icon-wrap">{% include icon.html name=i.icon %}</div>
+        <h3>{{ i.name }}</h3>
+        <p>{{ i.text }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title">Featured Research</h2>
+      <a class="more" href="{{ '/research/' | relative_url }}#projects">All projects {% include icon.html name="arrow" %}</a>
+    </div>
+    <div class="grid grid-3">
+      {% assign featured = site.data.projects | where: "featured", true %}
+      {% for proj in featured limit: 4 %}{% include project-card.html project=proj %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two-col">
+    <div>
+      <div class="section-head">
+        <h2 class="section-title">Selected Publications</h2>
+        <a class="more" href="{{ '/publications/' | relative_url }}">All publications {% include icon.html name="arrow" %}</a>
+      </div>
+      <ol class="pub-list">
+        {% assign selected = site.data.publications | where: "selected", true | sort: "year" | reverse %}
+        {% for pub in selected limit: 5 %}{% include publication.html pub=pub %}{% endfor %}
+      </ol>
+    </div>
+    <aside>
+      <div class="section-head">
+        <h2 class="section-title">Funding Highlights</h2>
+      </div>
+      <ul class="funding-list">
+        {% assign funded = site.data.projects | where: "funding_highlight", true %}
+        {% for f in funded %}
+        <li{% if f.status == 'current' %} class="is-current"{% endif %}>
+          <div class="funding-agency">{{ f.agency }}</div>
+          <a href="{{ '/research/' | relative_url }}#{{ f.id }}">{{ f.title }}</a>
+          <div class="meta">{% include role.html project=f %} · {{ f.start }}–{{ f.end }}</div>
+        </li>
+        {% endfor %}
+      </ul>
+      <a class="more" href="{{ '/publications/' | relative_url }}#funding">Research funding {% include icon.html name="arrow" %}</a>
+    </aside>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap cta-inner">
+    <p>Interested in research collaboration or joining the research team?</p>
+    <a class="btn btn-light" href="{{ '/contact/' | relative_url }}">Get in touch</a>
+  </div>
+</section>

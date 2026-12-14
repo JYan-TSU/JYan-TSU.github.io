@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {%- assign p = site.data.profile -%}
+  {%- if page.url == "/" -%}
+    {%- capture page_title -%}{{ p.name }} | STEM Education Research | {{ p.institution }}{%- endcapture -%}
+  {%- else -%}
+    {%- capture page_title -%}{{ page.title }} | {{ p.name }}, {{ p.institution }}{%- endcapture -%}
+  {%- endif -%}
+  {%- assign page_desc = page.description | default: site.description -%}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_desc }}">
+  <meta name="keywords" content="{{ site.keywords | join: ', ' }}">
+  <meta name="author" content="{{ p.short_name }}">
+  {% if site.url != "" %}<link rel="canonical" href="{{ page.url | absolute_url }}">{% endif %}
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ page_desc }}">
+  {% if site.url != "" %}<meta property="og:url" content="{{ page.url | absolute_url }}">{% endif %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "{{ p.short_name }}",
+    "honorificPrefix": "Dr.",
+    "jobTitle": "{{ p.title }}",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "{{ p.institution }}" },
+    "knowsAbout": [{% for i in site.data.research.interests %}"{{ i.name }}"{% unless forloop.last %}, {% endunless %}{% endfor %}],
+    "description": "{{ p.statement | strip_newlines | escape }}"
+    {%- assign same = p.links | where_exp: "l", "l.url != ''" -%}
+    {%- if same.size > 0 -%},
+    "sameAs": [{% for l in same %}"{{ l.url }}"{% unless forloop.last %}, {% endunless %}{% endfor %}]
+    {%- endif -%}
+    {%- if site.url != "" -%},
+    "url": "{{ '/' | absolute_url }}"
+    {%- endif %}
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand-name">{{ p.name }}</span>
+        <span class="brand-sub">STEM Education · {{ p.institution }}</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        {% assign nav = "Home|/,About|/about/,Research|/research/,Team|/team/,Publications & Funding|/publications/,Contact|/contact/" | split: "," %}
+        {% for item in nav %}
+          {% assign parts = item | split: "|" %}
+          <a href="{{ parts[1] | relative_url }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a>
+        {% endfor %}
+        <a class="nav-cv" href="{{ p.cv | relative_url }}">{% include icon.html name="download" %} CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <div id="ph-banner" class="ph-banner" hidden>
+    <div class="wrap">Highlighted <mark class="ph">[ADD: …]</mark> items are placeholders waiting for real information.</div>
+  </div>
+
+  <main id="main">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>{{ p.name }}</strong><br>
+        {{ p.title }}<br>
+        {{ p.institution }}
+      </div>
+      <div class="footer-links">
+        {% for l in p.links %}{% if l.url != "" %}<a href="{{ l.url }}">{{ l.label }}</a>{% endif %}{% endfor %}
+        <a href="{{ p.cv | relative_url }}">CV (PDF)</a>
+        <a href="{{ '/contact/' | relative_url }}">Contact</a>
+      </div>
+      <div class="footer-meta">© {{ site.time | date: "%Y" }} {{ p.short_name }} · Last updated {{ site.time | date: "%B %Y" }}</div>
+    </div>
+  </footer>
+  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

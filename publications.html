@@ -1,0 +1,104 @@
+---
+layout: default
+title: Publications & Funding
+permalink: /publications/
+description: "Publications and research funding of Dr. Jing Yan, Tennessee State University: journal articles, conference papers, and funded projects in AI in education, learning analytics, and STEM education."
+---
+{% assign p = site.data.profile %}
+{% assign scholar = p.links | where: "label", "Google Scholar" | first %}
+{% assign orcid = p.links | where: "label", "ORCID" | first %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Publications &amp; Funding</p>
+    <h1>Publications and Research Funding</h1>
+    <div class="actions">
+      {% if scholar.url != "" %}<a class="btn" href="{{ scholar.url }}">Google Scholar</a>{% endif %}
+      {% if orcid.url != "" %}<a class="btn" href="{{ orcid.url }}">ORCID</a>{% endif %}
+      <a class="btn" href="{{ p.cv | relative_url }}">{% include icon.html name="download" %} Full CV</a>
+      <a class="btn" href="#funding">Research Funding</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="publications">
+  <div class="wrap narrow">
+    <h2 class="section-title">Selected Publications</h2>
+    <div class="filters" role="group" aria-label="Search and filter publications">
+      <label class="search">
+        <span class="sr-only">Search publications</span>
+        <input type="search" id="pub-search" placeholder="Search by title, author, or venue">
+      </label>
+      <div class="selects">
+        <label>Year
+          <select id="pub-year"><option value="all">All years</option></select>
+        </label>
+        <label>Research area
+          <select id="pub-area">
+            <option value="all">All areas</option>
+            {% for t in site.data.research.themes %}<option value="{{ t.id }}">{{ t.name }}</option>{% endfor %}
+          </select>
+        </label>
+        <label>Type
+          <select id="pub-type">
+            <option value="all">All types</option>
+            <option value="journal">Journal articles</option>
+            <option value="conference">Conference papers</option>
+            <option value="chapter">Book chapters</option>
+            <option value="other">Other scholarly work</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <p class="result-count meta" aria-live="polite"></p>
+    <p class="meta pub-note">* Corresponding author</p>
+    {% assign pub_sections = "journal|Journal Articles,conference|Conference Papers,chapter|Book Chapters,other|Other Scholarly Work" | split: "," %}
+    {% for sec in pub_sections %}
+    {% assign parts = sec | split: "|" %}
+    {% assign sec_pubs = site.data.publications | where: "type", parts[0] %}
+    {% if sec_pubs.size > 0 %}
+    <div class="pub-section" id="{{ parts[0] }}">
+      <h3 class="pub-section-title">{{ parts[1] }}</h3>
+      {% assign by_year = sec_pubs | group_by: "year" | sort: "name" | reverse %}
+      {% for group in by_year %}
+      <div class="year-group">
+        <h4 class="year">{{ group.name }}</h4>
+        <ol class="pub-list">
+          {% for pub in group.items %}{% include publication.html pub=pub %}{% endfor %}
+        </ol>
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+    {% endfor %}
+    <p class="pub-empty meta" hidden>No publications match these filters.</p>
+  </div>
+</section>
+
+<section class="section section-alt" id="funding">
+  <div class="wrap narrow">
+    <h2 class="section-title">Research Funding</h2>
+    <div class="filters" role="group" aria-label="Filter funded projects">
+      <div class="filter-row">
+        <button class="chip is-active" data-grant-status="all">All</button>
+        <button class="chip" data-grant-status="current">Current</button>
+        <button class="chip" data-grant-status="completed">Completed</button>
+      </div>
+      <div class="selects">
+        <label>Funding agency
+          <select id="grant-agency"><option value="all">All agencies</option></select>
+        </label>
+        <label>Year
+          <select id="grant-year"><option value="all">All years</option></select>
+        </label>
+      </div>
+    </div>
+    <div class="grant-list">
+      {% assign funded = site.data.projects | where: "funded", true %}
+      {% assign current = funded | where: "status", "current" %}
+      {% assign done = funded | where: "status", "completed" %}
+      {% for proj in current %}{% include project-card.html project=proj mode="funding" %}{% endfor %}
+      {% for proj in done %}{% include project-card.html project=proj mode="funding" %}{% endfor %}
+    </div>
+    <p class="grant-empty meta" hidden>No funded projects match these filters.</p>
+  </div>
+</section>

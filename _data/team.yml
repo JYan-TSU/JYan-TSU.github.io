@@ -1,0 +1,120 @@
+# ---------------------------------------------------------------
+# RESEARCH TEAM
+# To add a person, copy an entry in the right group. When a student
+# graduates, move their entry to "alumni".
+#
+#   photo:   file name in assets/img/team/, e.g. "jdoe.jpg"
+#            (leave empty for a neutral placeholder)
+#   website: personal or profile page (leave empty to hide)
+#   areas:   theme ids from research.yml: ai, analytics, stem, hbcu
+#            (connects the person to research themes)
+#
+# The entries below are PLACEHOLDERS showing the format.
+# ---------------------------------------------------------------
+
+faculty:
+  - name: "[ADD: Name]"
+    title: "[ADD: Title]"
+    institution: "[ADD: Institution]"
+    role: "Faculty collaborator"
+    interests: "[ADD: Research interests]"
+    bio: "[ADD: One or two sentence biography]"
+    project: "[ADD: Shared project]"
+    website: ""
+    photo: ""
+    areas: [ai]
+
+graduate:
+  - name: "[ADD: Name]"
+    program: "[ADD: Degree and program]"
+    department: "[ADD: Department]"
+    role: "Graduate researcher"
+    interests: "[ADD: Research interests]"
+    project: "[ADD: Current research project]"
+    description: "[ADD: One or two sentences about their work]"
+    website: ""
+    photo: ""
+    areas: [analytics]
+
+undergraduate:
+  - name: "[ADD: Name]"
+    major: "[ADD: Major]"
+    role: "Undergraduate researcher"
+    interests: "[ADD: Research interests]"
+    project: "[ADD: Current research project]"
+    photo: ""
+    areas: [stem]
+
+# External research collaborators (other institutions, partners, evaluators).
+collaborators:
+  - name: "[ADD: Name]"
+    position: "[ADD: Position]"
+    institution: "[ADD: Institution]"
+    role: "[ADD: Role in the project, e.g. Research collaborator or External evaluator]"
+    interests: "[ADD: Research interests]"
+    project: "[ADD: Related project]"
+    website: ""
+    photo: ""
+    areas: [hbcu]
+
+# Visiting scholars and visiting students who spent time with the team.
+#   type:     scholar or student
+#   position: e.g. "Associate Professor" or "Ph.D. student"
+#   period:   visit dates, e.g. "Sep 2024 – Aug 2025"
+#   focus:    what they worked on during the visit
+visitors:
+  - name: "Li Yang"
+    type: scholar
+    position: "Associate Professor"
+    institution: "Nanjing University of Posts and Telecommunications, China"
+    period: "Jan 2025 – Jul 2026"
+    focus: "Course-based undergraduate research experiences (CUREs), research-integrated teaching, student motivation, and learning gains in engineering education"
+    website: ""
+    photo: ""
+    areas: [stem, hbcu]
+
+  - name: "Xia Zhao"
+    type: scholar
+    position: "Professor"
+    institution: "Hebei University of Economics and Business, China"
+    period: "Feb 2025 – Feb 2026"
+    focus: "STEM education research on CUREs-based curriculum, with quantitative data analysis"
+    website: ""
+    photo: ""
+    areas: [stem]
+
+  - name: "Yihan Gao"
+    type: student
+    position: "Master's student"
+    institution: "Nanjing Normal University, China"
+    period: "May 2025 – Oct 2025"
+    focus: "Survey design and evaluation of STEM summer camp programs; learning assistants at TSU"
+    website: ""
+    photo: ""
+    areas: [stem]
+
+  - name: "Hanwen Cao"
+    type: student
+    position: "Master's student"
+    institution: "Yangzhou University, China"
+    period: "Feb 2026 – Jun 2026"
+    focus: "Generative AI adoption and STEM students' learning experiences"
+    website: ""
+    photo: ""
+    areas: [ai, stem]
+
+  - name: "Tong Wu"
+    type: student
+    position: "Master's student"
+    institution: "Yangzhou University, China"
+    period: "Feb 2026 – Jun 2026"
+    focus: "AI-enhanced learning analytics in STEM education"
+    website: ""
+    photo: ""
+    areas: [ai, analytics]
+
+# Former members (optional). Example:
+#  - name: "Name"
+#    role: "M.S. student, 2022–2024"
+#    now: "Current position"
+alumni: []

@@ -1,0 +1,131 @@
+---
+layout: default
+title: Research Team
+permalink: /team/
+description: "Faculty collaborators, graduate researchers, undergraduate researchers, research collaborators, and visiting scholars and students working with Dr. Jing Yan at Tennessee State University."
+---
+{% assign team = site.data.team %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Team</p>
+    <h1>Research Team</h1>
+    <p class="lead">Faculty, students, and collaborators working on research in AI, learning analytics, and STEM education.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-title">Faculty Collaborators</h2>
+    <div class="grid grid-2">
+      {% for m in team.faculty %}
+      <article class="card person person-wide">
+        {% include avatar.html photo=m.photo alt=m.name %}
+        <div>
+          <h3>{% if m.website != "" %}<a href="{{ m.website }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</h3>
+          <p class="meta">{{ m.title }}<br>{{ m.institution }}</p>
+          <p><span class="label">Research interests:</span> {{ m.interests }}</p>
+          {% if m.project != "" %}<p><span class="label">Project:</span> {{ m.project }}</p>{% endif %}
+          <p>{{ m.bio }}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <h2 class="section-title">Graduate Researchers</h2>
+    <div class="grid grid-3">
+      {% for m in team.graduate %}
+      <article class="card person">
+        {% include avatar.html photo=m.photo alt=m.name %}
+        <h3>{% if m.website != "" %}<a href="{{ m.website }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</h3>
+        <p class="meta">{{ m.program }}<br>{{ m.department }}</p>
+        <p><span class="label">Research interests:</span> {{ m.interests }}</p>
+        <p><span class="label">Current project:</span> {{ m.project }}</p>
+        <p>{{ m.description }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-title">Undergraduate Researchers</h2>
+    <div class="grid grid-3">
+      {% for m in team.undergraduate %}
+      <article class="card person">
+        {% include avatar.html photo=m.photo alt=m.name %}
+        <h3>{{ m.name }}</h3>
+        <p class="meta">{{ m.major }}</p>
+        <p><span class="label">Research interests:</span> {{ m.interests }}</p>
+        <p><span class="label">Current project:</span> {{ m.project }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% if team.collaborators.size > 0 %}
+<section class="section section-alt">
+  <div class="wrap">
+    <h2 class="section-title">Research Collaborators</h2>
+    <div class="grid grid-2">
+      {% for m in team.collaborators %}
+      <article class="card person person-wide">
+        {% include avatar.html photo=m.photo alt=m.name %}
+        <div>
+          <h3>{% if m.website != "" %}<a href="{{ m.website }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</h3>
+          <p class="meta">{{ m.position }}<br>{{ m.institution }}</p>
+          <p><span class="label">Role:</span> {{ m.role }}</p>
+          <p><span class="label">Research interests:</span> {{ m.interests }}</p>
+          {% if m.project != "" %}<p><span class="label">Project:</span> {{ m.project }}</p>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if team.visitors.size > 0 %}
+{% assign v_scholars = team.visitors | where: "type", "scholar" %}
+{% assign v_students = team.visitors | where: "type", "student" %}
+<section class="section" id="visitors">
+  <div class="wrap">
+    <h2 class="section-title">Visiting Scholars and Students</h2>
+    {% if v_scholars.size > 0 %}
+    <h3 class="subhead">Visiting Scholars</h3>
+    <div class="grid grid-2">
+      {% for m in v_scholars %}{% include visitor.html m=m %}{% endfor %}
+    </div>
+    {% endif %}
+    {% if v_students.size > 0 %}
+    <h3 class="subhead">Visiting Students</h3>
+    <div class="grid grid-2">
+      {% for m in v_students %}{% include visitor.html m=m %}{% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endif %}
+
+{% if team.alumni.size > 0 %}
+<section class="section section-alt">
+  <div class="wrap">
+    <h2 class="section-title">Alumni</h2>
+    <ul class="alumni">
+      {% for m in team.alumni %}<li><strong>{{ m.name }}</strong>, {{ m.role }}{% if m.now %} · Now: {{ m.now }}{% endif %}</li>{% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+
+<section class="cta">
+  <div class="wrap cta-inner">
+    <p>Students interested in joining the research team are welcome to reach out.</p>
+    <a class="btn btn-light" href="{{ '/contact/' | relative_url }}">Contact</a>
+  </div>
+</section>

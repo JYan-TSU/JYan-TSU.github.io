@@ -1,0 +1,277 @@
+# ---------------------------------------------------------------
+# RESEARCH PROJECTS AND FUNDING
+# One entry per project. Copy an entry to add a new one; the
+# Home, Research and Publications & Funding pages update themselves.
+#
+#   id:        short unique name, no spaces (used for links)
+#   role:      your role. Use exactly one of:
+#                pi            -> Principal Investigator
+#                co-pi         -> Co-Principal Investigator
+#                collaborator  -> Collaborator
+#                other         -> write the role in role_other
+#              (left empty, it shows as a placeholder)
+#   start/end: years, e.g. 2023 and 2026
+#   status:    current or completed
+#   areas:     theme ids from research.yml: ai, analytics, stem, hbcu
+#   funded:    true = listed under Research Funding
+#   featured:  true = shown on the Home page "Featured Research"
+#   funding_highlight: true = shown on the Home page "Funding Highlights"
+#   amount, award, url, description: leave empty ("") to hide
+#
+# Entries below are from the CV (Aug 2026 version): U.S. projects
+# where Jing Yan is PI, Co-PI, or Senior Personnel. Award numbers,
+# dates, amounts and descriptions updated from the NSF Current and
+# Pending Support form (certified 2026-11-09) where it lists the project.
+# ---------------------------------------------------------------
+
+- id: nsf-eir-learning-analytics
+  title: "Super Intelligence-Driven Learning Analytics to Predict Student Performance in STEM Education at Historically Black Colleges and Universities"
+  agency: "National Science Foundation (NSF)"
+  program: "Excellence in Research"
+  award: "DUE 2503017"
+  role: pi
+  role_other: ""
+  pi: "Jing Yan, Tennessee State University"
+  co_pis: ""
+  collaborators: ""
+  amount: "$700,000"
+  start: "2025"
+  end: "2028"
+  status: current
+  areas: [ai, analytics, stem, hbcu]
+  funded: true
+  featured: true
+  funding_highlight: true
+  url: ""
+  description: "This project integrates AI-driven performance prediction models with real-time learning analytics feedback to support STEM education at HBCUs. The models focus on predicting student performance, retention, and dropout so that timely educational interventions can be made."
+
+- id: spencer-cure-momentum
+  title: "Sustaining Momentum in Course-Based Undergraduate Research Experiences at Tennessee State University"
+  agency: "Spencer Foundation"
+  program: "NSF Rapid Response"
+  award: ""
+  role: pi
+  role_other: ""
+  pi: "Jing Yan, Tennessee State University"
+  co_pis: ""
+  collaborators: ""
+  amount: "$25,000"
+  start: "2025"
+  end: "2026"
+  status: current
+  areas: [stem, hbcu]
+  funded: true
+  featured: true
+  funding_highlight: false
+  url: ""
+  description: ""
+
+- id: nsf-hbcu-up-ai-curriculum
+  title: "Integrating Artificial Intelligence and Research-Based Experiential Learning into STEM Curriculum to Enhance Education and Student Retention at Tennessee State University"
+  agency: "National Science Foundation (NSF)"
+  program: "HBCU-UP Implementation Project"
+  award: "2605616"
+  role: co-pi
+  role_other: ""
+  pi: "Lin Li"
+  co_pis: ""
+  collaborators: ""
+  amount: "$3,000,000"
+  start: "2026"
+  end: "2031"
+  status: current
+  areas: [ai, stem, hbcu]
+  funded: true
+  featured: true
+  funding_highlight: true
+  url: ""
+  description: "This project aims to improve undergraduate engineering education and student retention at Tennessee State University. It integrates research-based experiential learning with scaffolded, pedagogically guided artificial intelligence (AI) instructional support into a coordinated four-year curriculum."
+
+- id: nsf-ujima
+  title: "UJIMA: Building Research Capacity at HBCUs"
+  agency: "National Science Foundation (NSF)"
+  program: "Ideas Labs"
+  award: ""
+  role: co-pi
+  role_other: ""
+  pi: "Lin Li"
+  co_pis: ""
+  collaborators: ""
+  amount: "$600,000"
+  start: "2024"
+  end: "2027"
+  status: current
+  areas: [hbcu]
+  funded: true
+  featured: true
+  funding_highlight: true
+  url: ""
+  description: "This project assesses, aligns, and improves research infrastructure and processes at five HBCUs by developing trained research administrators and scientists. The team uses open systems theory to build a model for sustaining research capacity across HBCUs."
+
+- id: nsf-catalyst-arvr
+  title: "Application of AR/VR Technology Based on Project-oriented CDIO Approach to Enhance STEM Education in HBCUs"
+  agency: "National Science Foundation (NSF)"
+  program: "Catalyst Research on Broadening Participation in STEM"
+  award: "2406126"
+  role: other
+  role_other: "Senior Personnel"
+  pi: "Shihui Liu"
+  co_pis: ""
+  collaborators: ""
+  amount: "$175,000"
+  start: "2024"
+  end: "2026"
+  status: current
+  areas: [stem, hbcu]
+  funded: true
+  featured: false
+  funding_highlight: false
+  url: ""
+  description: "This project develops and implements a Project-Oriented CDIO (Conceive, Design, Implement, Operate) approach that uses augmented reality (AR) technology in STEM courses at HBCUs, with a focus on situated and personalized learning experiences."
+
+- id: tn-oer-cycle4
+  title: "[ADD: Project title]"
+  agency: "Tennessee Open Education"
+  program: "Cycle 4 OER Grant"
+  award: ""
+  role: co-pi
+  role_other: ""
+  pi: "Kang Du"
+  co_pis: ""
+  collaborators: ""
+  amount: "$30,000"
+  start: "2024"
+  end: "2025"
+  status: completed
+  areas: []
+  funded: true
+  featured: false
+  funding_highlight: false
+  url: ""
+  description: ""
+
+- id: nsf-s-stem-hub
+  title: "S-STEM Organizational Partnerships Research Hub"
+  agency: "National Science Foundation (NSF)"
+  program: "S-STEM"
+  award: ""
+  role: co-pi
+  role_other: ""
+  pi: "Lin Li"
+  co_pis: ""
+  collaborators: ""
+  amount: "$15,000"
+  start: "2022"
+  end: "2023"
+  status: completed
+  areas: [stem]
+  funded: true
+  featured: false
+  funding_highlight: false
+  url: ""
+  description: ""
+
+- id: tsufi-prem
+  title: "Tennessee State University – Fisk – Illinois Partnership for Research and Education in Materials (TSUFI-PREM)"
+  agency: "National Science Foundation (NSF)"
+  program: "Partnership for Research and Education in Materials (PREM)"
+  award: "2424463"
+  role: other
+  role_other: "Senior Personnel"
+  pi: "Richard Mu"
+  co_pis: ""
+  collaborators: ""
+  amount: "$4,200,000"
+  start: "2024"
+  end: "2030"
+  status: current
+  areas: [stem, hbcu]
+  funded: true
+  featured: false
+  funding_highlight: false
+  url: ""
+  description: "A research and education partnership between Tennessee State University, Fisk University, and the Illinois Materials Research Science and Engineering Center (I-MRSEC) at the University of Illinois Urbana-Champaign. It expands research infrastructure and educational resources to support recruitment, retention, and degree attainment of minority students in materials education and careers."
+
+- id: nsf-hbcu-up-cures-studio
+  title: "Enhancement of CUREs-based Curriculum and Immersive Engineering Studio to Enhance Engineering Education and Retention of Underrepresented Engineers at TSU"
+  agency: "National Science Foundation (NSF)"
+  program: "HBCU-UP Implementation Project"
+  award: ""
+  role: other
+  role_other: "Senior Personnel"
+  pi: "Lin Li"
+  co_pis: "C. Armwood, C. McCurry, N. McMurray"
+  collaborators: ""
+  amount: "$2,250,000"
+  start: "2023"
+  end: "2028"
+  status: current
+  areas: [stem, hbcu]
+  funded: true
+  featured: false
+  funding_highlight: false
+  url: ""
+  description: ""
+
+- id: tsu-aviation-workforce
+  title: "Tennessee State University (TSU) Aviation Maintenance Technical Workers Workforce Development Grant"
+  agency: "Federal Aviation Administration (FAA)"
+  program: ""
+  award: ""
+  role: other
+  role_other: "Senior Personnel"
+  pi: "Ivan Mosley"
+  co_pis: ""
+  collaborators: ""
+  amount: "$800,000"
+  start: "2024"
+  end: "2026"
+  status: current
+  areas: []
+  funded: true
+  featured: false
+  funding_highlight: false
+  url: ""
+  description: ""
+
+- id: nsf-active-flipped-learning
+  title: "Investigating the Effect of Active Flipped Learning in STEM Education"
+  agency: "National Science Foundation (NSF)"
+  program: ""
+  award: ""
+  role: other
+  role_other: "Senior Personnel"
+  pi: "Lin Li"
+  co_pis: "J. Yin, F. Amini, T. Kwembe"
+  collaborators: ""
+  amount: "$350,000"
+  start: "2016"
+  end: "2019"
+  status: completed
+  areas: [stem]
+  funded: true
+  featured: false
+  funding_highlight: false
+  url: ""
+  description: ""
+
+- id: nsf-promise-scholarships
+  title: "STEM: Promoting Recruitment and Retention of Minority Transfer Students in Science & Engineering (PROMISE) Program through STEM Scholarships"
+  agency: "National Science Foundation (NSF)"
+  program: ""
+  award: ""
+  role: other
+  role_other: "Senior Personnel"
+  pi: "Lin Li"
+  co_pis: "R. Parthasarathy, N. McMurray, J. Yin"
+  collaborators: ""
+  amount: "$1,000,000"
+  start: "2021"
+  end: "2026"
+  status: current
+  areas: [stem]
+  funded: true
+  featured: false
+  funding_highlight: false
+  url: ""
+  description: ""

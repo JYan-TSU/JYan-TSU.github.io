@@ -1,0 +1,86 @@
+# ---------------------------------------------------------------
+# PROFILE: name, contact, links, education, biography
+# Anything written as [ADD: ...] is a placeholder. It shows up
+# highlighted in yellow on the site until you replace it.
+# ---------------------------------------------------------------
+
+name: "Dr. Jing Yan"
+short_name: "Jing Yan"
+title: "Research Associate Professor of Engineering Education"
+institution: "Tennessee State University"
+
+statement: >-
+  My research focuses on the intersection of artificial intelligence, learning
+  analytics, and STEM education, with an emphasis on understanding and improving
+  student learning and success in higher education.
+
+# Headshot: put the file in assets/img/ and write its name here, e.g. "headshot.jpg".
+# Leave empty to show a neutral placeholder.
+photo: ""
+
+# CV: replace assets/cv/Jing_Yan_CV.pdf with your current CV (keep the same file name).
+cv: "/assets/cv/Jing_Yan_CV.pdf"
+
+contact:
+  email: "[ADD: email address]"
+  phone: "[ADD: office phone]"
+  office: "[ADD: office building and room]"
+  # Contact form: GitHub Pages cannot receive form messages by itself.
+  # Create a free form at https://formspree.io, then paste its address
+  # here (e.g. "https://formspree.io/f/abcdwxyz"). Leave empty to hide the form.
+  form_endpoint: ""
+  department: "[ADD: department or center name]"
+  address: "[ADD: mailing address], Tennessee State University, Nashville, TN"
+
+# External profiles. Leave url empty if you do not have one; it will show as a placeholder.
+links:
+  - label: "Google Scholar"
+    url: ""
+  - label: "ORCID"
+    url: "https://orcid.org/0000-0001-9663-8110"
+  - label: "LinkedIn"
+    url: ""
+  - label: "University profile"
+    url: ""
+
+# Academic background. Fill in exactly as it should appear.
+education:
+  - degree: "Ph.D."
+    field: "[ADD: field]"
+    institution: "[ADD: institution]"
+    year: "[ADD: year]"
+  - degree: "M.S."
+    field: "[ADD: field]"
+    institution: "[ADD: institution]"
+    year: "[ADD: year]"
+  - degree: "M.A."
+    field: "[ADD: field]"
+    institution: "[ADD: institution]"
+    year: "[ADD: year]"
+  - degree: "B.A."
+    field: "[ADD: field]"
+    institution: "[ADD: institution]"
+    year: "[ADD: year]"
+
+# Biography paragraphs (About page).
+bio:
+  - >-
+    Dr. Jing Yan is a Research Associate Professor of Engineering Education at Tennessee
+    State University. Dr. Yan's research focuses on the intersection of artificial
+    intelligence, learning analytics, and STEM education, with an emphasis on
+    understanding and improving student learning and success in higher education.
+  - >-
+    [ADD: academic background in one or two sentences, e.g. degrees and the
+    institutions where they were earned]
+  - >-
+    [ADD: previous academic positions and experience before joining Tennessee
+    State University]
+
+# Research, teaching and service activities (About page).
+activities:
+  - label: "Research"
+    text: "[ADD: current research activities, e.g. funded projects led or supported]"
+  - label: "Teaching"
+    text: "[ADD: courses taught or mentoring roles]"
+  - label: "Service"
+    text: "[ADD: committees, reviewing, editorial or professional service]"

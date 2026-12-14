@@ -1,0 +1,49 @@
+{%- assign p = include.project -%}
+{%- capture period -%}{{ p.start }}{% if p.end != "" %}–{{ p.end }}{% endif %}{%- endcapture -%}
+{%- if include.mode == "full" -%}
+<article class="card project{% if p.status == 'current' %} is-current{% endif %}" id="{{ p.id }}" data-areas="{{ p.areas | join: ' ' }}" data-status="{{ p.status }}">
+  <div class="project-top">
+    <span class="badge badge-{{ p.status }}">{{ p.status | capitalize }}</span>
+    {% for a in p.areas %}{% assign t = site.data.research.themes | where: "id", a | first %}{% if t %}<a class="tag" href="#theme-{{ t.id }}">{{ t.name }}</a>{% endif %}{% endfor %}
+  </div>
+  <h3>{% if p.url != "" %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+  {% if p.description != "" %}<p>{{ p.description }}</p>{% endif %}
+  <dl class="facts">
+    <div><dt>My role</dt><dd>{% include role.html project=p %}</dd></div>
+    <div><dt>Funding agency</dt><dd>{{ p.agency }}{% if p.program != "" %}<br><span class="meta">{{ p.program }}</span>{% endif %}</dd></div>
+    {% if p.award != "" %}<div><dt>Award number</dt><dd>{{ p.award }}</dd></div>{% endif %}
+    <div><dt>Project period</dt><dd>{{ period }}</dd></div>
+    {% if p.amount != "" %}<div><dt>Funding amount</dt><dd>{{ p.amount }}</dd></div>{% endif %}
+    <div><dt>Principal Investigator</dt><dd>{{ p.pi }}</dd></div>
+    {% if p.co_pis != "" %}<div><dt>Co-PIs</dt><dd>{{ p.co_pis }}</dd></div>{% endif %}
+    {% if p.collaborators != "" %}<div class="wide"><dt>Collaborators</dt><dd>{{ p.collaborators }}</dd></div>{% endif %}
+  </dl>
+</article>
+{%- elsif include.mode == "funding" -%}
+<article class="grant{% if p.status == 'current' %} is-current{% endif %}" data-status="{{ p.status }}" data-agency="{{ p.agency | escape }}" data-start="{{ p.start }}" data-end="{{ p.end }}">
+  <div class="grant-head">
+    <h3>{{ p.title }}</h3>
+    <span class="badge badge-{{ p.status }}">{{ p.status | capitalize }}</span>
+  </div>
+  <p class="grant-line">
+    <span>{{ p.agency }}</span>
+    {% if p.award != "" %}<span>{{ p.award }}</span>{% endif %}
+    <span>{% include role.html project=p %}</span>
+    <span>{{ period }}</span>
+    {% if p.amount != "" %}<span>{{ p.amount }}</span>{% endif %}
+  </p>
+  {% if p.description != "" %}<p>{{ p.description }}</p>{% endif %}
+  <a class="more" href="{{ '/research/' | relative_url }}#{{ p.id }}">Project details {% include icon.html name="arrow" %}</a>
+</article>
+{%- else -%}
+<article class="card project{% if p.status == 'current' %} is-current{% endif %}">
+  <div class="project-top">
+    <span class="badge badge-{{ p.status }}">{{ p.status | capitalize }}</span>
+    {% for a in p.areas %}{% assign t = site.data.research.themes | where: "id", a | first %}{% if t %}<span class="tag">{{ t.name }}</span>{% endif %}{% endfor %}
+  </div>
+  <h3>{{ p.title }}</h3>
+  <p class="meta">{{ p.agency }}<br>{% include role.html project=p %}</p>
+  {% if p.description != "" %}<p>{{ p.description }}</p>{% endif %}
+  <a class="more" href="{{ '/research/' | relative_url }}#{{ p.id }}">Project details {% include icon.html name="arrow" %}</a>
+</article>
+{%- endif -%}

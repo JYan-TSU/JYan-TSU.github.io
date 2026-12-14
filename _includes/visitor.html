@@ -1,0 +1,11 @@
+{%- comment -%} One visiting scholar or student card. Usage: {% include visitor.html m=person %} {%- endcomment -%}
+{%- assign m = include.m -%}
+<article class="card person person-wide">
+  {% include avatar.html photo=m.photo alt=m.name %}
+  <div>
+    <h3>{% if m.website != "" %}<a href="{{ m.website }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</h3>
+    <p class="meta">{{ m.position }}<br>{{ m.institution }}</p>
+    <p><span class="label">Visit:</span> {{ m.period }}</p>
+    {% if m.focus != "" %}<p><span class="label">Research focus:</span> {{ m.focus }}</p>{% endif %}
+  </div>
+</article>

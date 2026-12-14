@@ -1,0 +1,73 @@
+# ---------------------------------------------------------------
+# RESEARCH AGENDA (shown on Home, About and Research pages)
+# ---------------------------------------------------------------
+agenda:
+  - "Understanding student learning"
+  - "Developing data-informed approaches"
+  - "Improving STEM education and student success"
+
+# ---------------------------------------------------------------
+# RESEARCH INTERESTS (cards on the Home page)
+# icon: one of ai, analytics, stem, engineering, success, hbcu
+# ---------------------------------------------------------------
+interests:
+  - name: "Artificial Intelligence in Education"
+    icon: ai
+    theme: "ai"
+    text: "AI applications for teaching, learning, student performance, and educational decision-making."
+  - name: "Learning Analytics"
+    icon: analytics
+    theme: "analytics"
+    text: "Using student learning data to understand performance and inform timely, data-informed support."
+  - name: "STEM Education"
+    icon: stem
+    theme: "stem"
+    text: "STEM learning, curriculum and instructional design, and student engagement."
+  - name: "Engineering Education"
+    icon: engineering
+    theme: "stem"
+    text: "Teaching and learning in engineering and computer science programs."
+  - name: "Student Learning and Success"
+    icon: success
+    theme: ""
+    text: "Understanding and improving student learning and success in higher education."
+  - name: "HBCU STEM Education"
+    icon: hbcu
+    theme: "hbcu"
+    text: "STEM education and student success at Historically Black Colleges and Universities."
+
+# ---------------------------------------------------------------
+# RESEARCH THEMES (Research page). The id is used to tag projects
+# in projects.yml so they can be filtered.
+# ---------------------------------------------------------------
+themes:
+  - id: ai
+    name: "Artificial Intelligence in Education"
+    icon: ai
+    text: "Research involving AI applications for teaching, learning, student performance, and educational decision-making."
+    topics: []
+  - id: analytics
+    name: "Learning Analytics"
+    icon: analytics
+    text: "Research involving:"
+    topics:
+      - "Student learning data"
+      - "Predictive analytics"
+      - "Student performance"
+      - "Early identification of academic challenges"
+      - "Data-informed interventions"
+  - id: stem
+    name: "STEM and Engineering Education"
+    icon: engineering
+    text: "Research involving:"
+    topics:
+      - "Engineering education"
+      - "Computer science education"
+      - "STEM learning"
+      - "Curriculum and instructional design"
+      - "Student engagement"
+  - id: hbcu
+    name: "HBCU STEM Education"
+    icon: hbcu
+    text: "Research examining STEM education and student success at Historically Black Colleges and Universities."
+    topics: []

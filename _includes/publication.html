@@ -1,0 +1,15 @@
+{%- comment -%} One publication in APA-like style. {%- endcomment -%}
+{%- assign pub = include.pub -%}
+<li class="pub" data-type="{{ pub.type }}" data-year="{{ pub.year }}" data-areas="{{ pub.areas | join: ' ' }}">
+  <p class="cite">
+    <span class="pub-authors">{{ pub.authors | replace: "Yan, J.", "<strong>Yan, J.</strong>" }}</span>
+    ({{ pub.year }}).
+    <span class="pub-title">{% if pub.url != "" %}<a href="{{ pub.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}.</span>
+    <em>{{ pub.venue }}</em>{% if pub.volume != "" %}, <em>{{ pub.volume }}</em>{% endif %}{% if pub.issue != "" %}({{ pub.issue }}){% endif %}{% if pub.pages != "" %}, {{ pub.pages }}{% endif %}.
+    {% if pub.doi != "" %}<a class="doi" href="https://doi.org/{{ pub.doi }}">https://doi.org/{{ pub.doi }}</a>{% endif %}
+  </p>
+  <div class="pub-meta">
+    {% case pub.type %}{% when "journal" %}<span class="type">Journal article</span>{% when "conference" %}<span class="type">Conference paper</span>{% when "chapter" %}<span class="type">Book chapter</span>{% else %}<span class="type">Other scholarly work</span>{% endcase %}
+    {% for a in pub.areas %}{% assign t = site.data.research.themes | where: "id", a | first %}{% if t %}<span class="tag">{{ t.name }}</span>{% endif %}{% endfor %}
+  </div>
+</li>

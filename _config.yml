@@ -1,0 +1,27 @@
+# Site settings
+title: "Dr. Jing Yan"
+description: "Dr. Jing Yan is a Research Associate Professor of Engineering Education at Tennessee State University whose research connects artificial intelligence, learning analytics, and STEM education to understand and improve student learning and success."
+keywords:
+  - Jing Yan
+  - Tennessee State University
+  - STEM education
+  - AI in education
+  - artificial intelligence in education
+  - learning analytics
+  - engineering education
+  - HBCU STEM education
+  - student success
+
+# Set url to the site's address once it is live, e.g. "https://jingyan.github.io".
+# It is used for search engines (sitemap, canonical links).
+url: "https://jyan-tsu.github.io"
+# If the repository is named <username>.github.io, leave baseurl empty.
+# If it is any other name (for example "website"), set baseurl: "/website".
+baseurl: ""
+
+markdown: kramdown
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

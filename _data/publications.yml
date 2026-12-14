@@ -1,0 +1,471 @@
+# ---------------------------------------------------------------
+# PUBLICATIONS
+# One entry per publication, any order (the site sorts newest first).
+#
+#   type:   journal, conference, chapter, or other
+#   areas:  theme ids from research.yml: ai, analytics, stem, hbcu
+#   volume, issue, pages, doi, url: leave empty ("") when not available
+#   doi:    just the identifier, e.g. 10.1000/xyz123 (no https://)
+#   selected: true = shown on the Home page "Selected Publications"
+#   Your name in "authors" is bolded automatically if written "Yan, J."
+#
+#   Write "Yan, J.*" for corresponding author (the * is explained
+#   on the Publications page).
+#
+# Entries below are from the CV (Aug 2026 version).
+# ---------------------------------------------------------------
+
+- title: "Pre-course motivation, background characteristics, and reported course experiences in research-integrated engineering courses: An exploratory two-wave prospective study at a Historically Black University"
+  authors: "Yang, L., Yan, J.*, & Li, L."
+  year: "2026"
+  venue: "European Journal of Engineering Education"
+  volume: ""
+  issue: ""
+  pages: "1–18"
+  doi: ""
+  url: ""
+  type: journal
+  areas: [stem, hbcu]
+  selected: true
+
+- title: "Faculty perspectives on course-based undergraduate research experiences in engineering: Adoption, implementation, and institutional conditions"
+  authors: "Yang, L., Yan, J.*, & Li, L."
+  year: "2026"
+  venue: "Innovations in Education and Teaching International"
+  volume: ""
+  issue: ""
+  pages: "1–16"
+  doi: "10.1080/14703297.2026.2748863"
+  url: ""
+  type: journal
+  areas: [stem]
+  selected: true
+
+- title: "Factors influencing engaged learning among engineering undergraduates"
+  authors: "Zhao, X., Yan, J.*, Ranganathan, P., Wen, K., Liu, S., & Li, L."
+  year: "2026"
+  venue: "International Journal of Engineering Education"
+  volume: "42"
+  issue: "2"
+  pages: "549–557"
+  doi: ""
+  url: ""
+  type: journal
+  areas: [stem]
+  selected: true
+
+- title: "Exploring the impact of curriculum-based research experiences on student engagement in STEM at HBCUs"
+  authors: "Yan, J.*, Yang, L., Xiong, K., Liu, S., & Li, L."
+  year: "2026"
+  venue: "Journal of Civil Engineering Education"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: "10.1061/JCEECD/EIENG-2407"
+  url: ""
+  type: journal
+  areas: [stem, hbcu]
+  selected: true
+
+- title: "Apology strategies and ritual frame indicating expressions (RFIEs) in advanced Korean learners' Chinese: An interlanguage pragmatic study"
+  authors: "Yang, L., Yan, J., & Yuan, Z. M."
+  year: "2026"
+  venue: "System"
+  volume: "138"
+  issue: ""
+  pages: "103974"
+  doi: ""
+  url: ""
+  type: journal
+  areas: []
+  selected: false
+
+- title: "NSF EIR: An evaluation of students' changes in engagement and attitudes in STEM summer camps"
+  authors: "Gao, Y., Yan, J.*, & Li, L."
+  year: "2026"
+  venue: "2026 ASEE Annual Conference & Exposition, Charlotte, North Carolina"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: "10.18260/1-2--60265"
+  url: ""
+  type: conference
+  areas: [stem]
+  selected: false
+
+- title: "NSF S-STEM: Factors influencing sense of belonging among STEM students at HBCUs: Evidence from a quantitative study"
+  authors: "Zhao, X., Yan, J.*, & Li, L."
+  year: "2026"
+  venue: "2026 ASEE Annual Conference & Exposition, Charlotte, North Carolina"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: "10.18260/1-2--60296"
+  url: ""
+  type: conference
+  areas: [stem, hbcu]
+  selected: false
+
+- title: "NSF HBCU-UP: Discipline-specific patterns in research-integrated engineering courses at an HBCU"
+  authors: "Yang, L., Yan, J.*, & Li, L."
+  year: "2026"
+  venue: "2026 ASEE Annual Conference & Exposition, Charlotte, North Carolina"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: "10.18260/1-2--60267"
+  url: ""
+  type: conference
+  areas: [stem, hbcu]
+  selected: false
+
+- title: "Exploring the impacts of learning assistants on students' learning engagement and sense of belonging in STEM classrooms"
+  authors: "Gao, Y., Yan, J.*, & Li, L."
+  year: "2026"
+  venue: "2026 ASEE Southeastern Section Conference, University of Memphis, Tennessee"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: "10.18260/1-2--57980"
+  url: ""
+  type: conference
+  areas: [stem]
+  selected: false
+
+- title: "Predictors of student evaluations in engineering course-based undergraduate research experiences at an HBCU"
+  authors: "Yang, L., Yan, J.*, & Li, L."
+  year: "2026"
+  venue: "2026 ASEE Southeastern Section Conference, University of Memphis, Tennessee"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: "10.18260/1-2--58000"
+  url: ""
+  type: conference
+  areas: [stem, hbcu]
+  selected: false
+
+- title: "Bridging the engagement gap: How the Concrete Canoe Competition enhances learning engagement among underrepresented engineering students"
+  authors: "Zhao, X., Yan, J.*, & Li, L."
+  year: "2026"
+  venue: "2026 ASEE Southeastern Section Conference, University of Memphis, Tennessee"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: "10.18260/1-2--57954"
+  url: ""
+  type: conference
+  areas: [stem]
+  selected: false
+
+- title: "BOARD #482: NSF HBCU-UP Implementation Program: Enhancing STEM education for underrepresented students through course-based undergraduate research at HBCUs"
+  authors: "Yan, J.*, Li, L., & Mosley, I. T."
+  year: "2025"
+  venue: "2025 ASEE Annual Conference & Exposition, Montreal, Quebec, Canada"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: "10.18260/1-2--55998"
+  url: ""
+  type: conference
+  areas: [stem, hbcu]
+  selected: false
+
+- title: "Rechargeable cement-based solid-state nickel-iron batteries for energy storage of self-powered buildings"
+  authors: "Yin, D., Liu, S., Yin, L., Du, K., Yan, J., Armwood-Gordon, C. K., & Li, L."
+  year: "2025"
+  venue: "Sustainable Materials and Technologies"
+  volume: "44"
+  issue: ""
+  pages: "e01350"
+  doi: ""
+  url: ""
+  type: journal
+  areas: []
+  selected: false
+
+- title: "Enhanced hydrogen storage in K and Na decorated DHP-graphene monolayer: DFT and GCMC study"
+  authors: "Wang, Q., Sun, H., Li, Q., Yang, X., Chen, W., Yan, J., ... & Wang, Y."
+  year: "2025"
+  venue: "Chemical Physics Letters"
+  volume: "865"
+  issue: ""
+  pages: "141932"
+  doi: ""
+  url: ""
+  type: journal
+  areas: []
+  selected: false
+
+- title: "Board 183: A case study of AFL models on factors of engaged learning in STEM education"
+  authors: "Yan, J.*, & Li, L."
+  year: "2024"
+  venue: "2024 ASEE Annual Conference & Exposition, Portland, Oregon"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: "10.18260/1-2--46747"
+  url: ""
+  type: conference
+  areas: [stem]
+  selected: false
+
+- title: "Defected BN substrate induces the transition from Schottky to Ohmic contact in two-dimensional metals–semiconductor junctions"
+  authors: "Pan, C., Shi, A., Gong, W., Chen, W., Yan, J., Zhang, X., ... & Niu, X."
+  year: "2024"
+  venue: "ACS Materials Letters"
+  volume: "6"
+  issue: "6"
+  pages: "2118–2125"
+  doi: ""
+  url: ""
+  type: journal
+  areas: []
+  selected: false
+
+- title: "Development of rechargeable cement-based batteries with carbon fiber mesh for energy storage solutions"
+  authors: "Yin, L., Liu, S., Yin, D., Du, K., Yan, J., Armwood-Gordon, C. K., & Li, L."
+  year: "2024"
+  venue: "Journal of Energy Storage"
+  volume: "93"
+  issue: ""
+  pages: "112181"
+  doi: ""
+  url: ""
+  type: journal
+  areas: []
+  selected: false
+
+- title: "Promoting persistence: Providing support for HBCU students from low-income backgrounds"
+  authors: "Boyd, B., Yan, J., Lightner, T., Mugo, M., Toldson, I. A., & Li, L."
+  year: "2024"
+  venue: "2024 ASEE Annual Conference & Exposition, Portland, Oregon"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: "10.18260/1-2--47895"
+  url: ""
+  type: conference
+  areas: [stem, hbcu]
+  selected: false
+
+- title: "On translation of Report on the Work of the Government 2023 from the perspective of Skopos theory"
+  authors: "He, R., & Yan, J.*"
+  year: "2024"
+  venue: "International Journal of Language, Literature and Culture"
+  volume: "4"
+  issue: "1"
+  pages: "16–23"
+  doi: ""
+  url: ""
+  type: journal
+  areas: []
+  selected: false
+
+- title: "An interpretation of the love tragedy in The Age of Innocence from the perspective of the topographical level"
+  authors: "Mao, M., & Yan, J.*"
+  year: "2024"
+  venue: "International Journal of Research Publications"
+  volume: "140"
+  issue: "1"
+  pages: "10"
+  doi: ""
+  url: ""
+  type: journal
+  areas: []
+  selected: false
+
+- title: "Factors affecting active flipped learning on underrepresented students in three STEM courses"
+  authors: "Yan, J., Liu, S., Armwood-Gordon, C., & Li, L."
+  year: "2024"
+  venue: "Education and Information Technologies"
+  volume: ""
+  issue: ""
+  pages: "1–14"
+  doi: ""
+  url: ""
+  type: journal
+  areas: [stem]
+  selected: true
+
+- title: "Assessing the impact of state funding on higher education in the United States: Trends, allocation, and implications"
+  authors: "Yan, J.*, Armwood-Gordon, C., & Li, L."
+  year: "2023"
+  venue: "International Journal of Research Publications"
+  volume: ""
+  issue: ""
+  pages: "204–209"
+  doi: ""
+  url: ""
+  type: journal
+  areas: []
+  selected: false
+
+- title: "An investigation of educational leader's personality style inventory in K12 and higher education levels"
+  authors: "Yan, J.*, & Li, L."
+  year: "2023"
+  venue: "International Journal of English Literature and Social Sciences"
+  volume: "8"
+  issue: "6"
+  pages: "262–266"
+  doi: ""
+  url: ""
+  type: journal
+  areas: []
+  selected: false
+
+- title: "The study of pauses in oral production from the perspective of language proficiency"
+  authors: "Ding, C., & Yan, J.*"
+  year: "2023"
+  venue: "International Journal of Language, Literature and Culture"
+  volume: "3"
+  issue: "6"
+  pages: "1–15"
+  doi: ""
+  url: ""
+  type: journal
+  areas: []
+  selected: false
+
+- title: "Metal clusters effectively adjust the local environment of polymeric carbon nitride for bifunctional overall water splitting"
+  authors: "Shi, A., Li, W., Zhang, X., Liu, L., Chen, W., Yan, J., Niu, X., Lv, J., & Li, X."
+  year: "2023"
+  venue: "The Journal of Physical Chemistry Letters"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: ""
+  url: ""
+  type: journal
+  areas: []
+  selected: false
+
+- title: "Two new prenylated 2-arylbenzofurans from Artocarpus nanchuanensis and their antirespiratory burst activities"
+  authors: "Yan, J.*, & Sun, R."
+  year: "2022"
+  venue: "Chemistry of Natural Compounds"
+  volume: "58"
+  issue: ""
+  pages: "442–445"
+  doi: ""
+  url: ""
+  type: journal
+  areas: []
+  selected: false
+
+- title: "A comparison of the application of Total Physical Response method in Chinese and US online classroom teaching"
+  authors: "Yan, J.*, Yan, Y., & Zhu, Y."
+  year: "2021"
+  venue: "Science Popular"
+  volume: "1348"
+  issue: "10"
+  pages: "35–36"
+  doi: ""
+  url: ""
+  type: journal
+  areas: []
+  selected: false
+
+- title: "The application of artificial intelligence in primary and secondary school English teaching"
+  authors: "Cai, S. J., Wen, L., & Yan, J.*"
+  year: "2021"
+  venue: "English Square"
+  volume: "173"
+  issue: "10"
+  pages: "131–133"
+  doi: ""
+  url: ""
+  type: journal
+  areas: [ai]
+  selected: false
+
+- title: "Effects of summer transportation institute on minority high school students' perception on STEM learning"
+  authors: "Yan, J., Wen, K. J., & Li, L."
+  year: "2019"
+  venue: "Journal of STEM Education: Innovations and Research"
+  volume: "20"
+  issue: "2"
+  pages: "58–64"
+  doi: ""
+  url: ""
+  type: journal
+  areas: [stem]
+  selected: false
+
+- title: "Student leadership displayed in an active flipped learning STEM course compared to a non-active flipped learning STEM course"
+  authors: "Yan, J., & Barbara, H."
+  year: "2019"
+  venue: "Journal of Research in Higher Education"
+  volume: "2"
+  issue: ""
+  pages: "23–38"
+  doi: ""
+  url: ""
+  type: journal
+  areas: [stem]
+  selected: false
+
+- title: "Prompting active learning through implementing self-regulated learning assessment in multiple STEM courses"
+  authors: "Zheng, W., Yan, J., & Shih, H."
+  year: "2019"
+  venue: "Journal of Modern Education Review"
+  volume: "9"
+  issue: "8"
+  pages: "517–531"
+  doi: ""
+  url: ""
+  type: journal
+  areas: [stem]
+  selected: false
+
+- title: "A comparison of flipped and traditional classroom learning: A case study in mechanical engineering"
+  authors: "Yan, J.*, Li, L., Yin, J. J., & Nie, Y. J."
+  year: "2018"
+  venue: "International Journal of Engineering Education"
+  volume: "34"
+  issue: "6"
+  pages: "1876–1887"
+  doi: ""
+  url: ""
+  type: journal
+  areas: [stem]
+  selected: false
+
+- title: "Board 85: Preliminary study of active flipped learning in engineering mechanics"
+  authors: "Yan, J.*, Nie, Y., Li, L., & Yin, J."
+  year: "2018"
+  venue: "2018 ASEE Annual Conference & Exposition, Salt Lake City, Utah"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: "10.18260/1-2--30122"
+  url: ""
+  type: conference
+  areas: [stem]
+  selected: false
+
+- title: "Board 165: Effects of online collaborative learning with scaffolding in multiple STEM courses based on results from three consecutive-year implementation"
+  authors: "Zheng, W., Yan, J., Allison, J. R., Zhang, Z., & Shih, H."
+  year: "2018"
+  venue: "2018 ASEE Annual Conference & Exposition, Salt Lake City, Utah"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: "10.18260/1-2--29970"
+  url: ""
+  type: conference
+  areas: [stem]
+  selected: false
+
+- title: "Board 166: Exploring follow-up effect of scaffolding for creative problem solving through question prompts in project-based community service learning"
+  authors: "Zheng, W., Yuan, Y., Yan, J., Allison, J. R., & Yin, J."
+  year: "2018"
+  venue: "2018 ASEE Annual Conference & Exposition, Salt Lake City, Utah"
+  volume: ""
+  issue: ""
+  pages: ""
+  doi: "10.18260/1-2--29971"
+  url: ""
+  type: conference
+  areas: [stem]
+  selected: false

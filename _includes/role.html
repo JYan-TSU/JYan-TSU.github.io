@@ -1,0 +1,8 @@
+{%- comment -%} Shows the full role name for a project. Usage: {% include role.html project=p %} {%- endcomment -%}
+{%- assign r = include.project.role -%}
+{%- if r == "pi" -%}<span class="role role-pi">Principal Investigator</span>
+{%- elsif r == "co-pi" -%}<span class="role role-copi">Co-Principal Investigator</span>
+{%- elsif r == "collaborator" -%}<span class="role role-collab">Collaborator</span>
+{%- elsif r == "other" -%}<span class="role role-other">{{ include.project.role_other }}</span>
+{%- else -%}<span class="role">[ADD: role (PI, Co-PI, Collaborator, or other)]</span>
+{%- endif -%}

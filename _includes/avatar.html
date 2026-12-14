@@ -1,0 +1,5 @@
+{%- if include.photo and include.photo != "" -%}
+<img class="avatar" src="{{ include.dir | default: '/assets/img/team/' | append: include.photo | relative_url }}" alt="{{ include.alt }}" loading="lazy">
+{%- else -%}
+<div class="avatar avatar-empty" aria-hidden="true">{% include icon.html name="person" %}</div>
+{%- endif -%}
