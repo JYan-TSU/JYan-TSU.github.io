@@ -29,7 +29,7 @@ collaborators: []
 visitors:
   - name: "Dr. Li Yang"
     type: scholar
-    position: "Associate Professor"
+    position: "Associate Professor of Pragmatics"
     institution: "Nanjing University of Posts and Telecommunications, China"
     period: "Jan 2025 – Jul 2026"
     focus: "CUREs, research-integrated teaching, and student motivation in engineering education"
@@ -39,7 +39,7 @@ visitors:
 
   - name: "Dr. Xia Zhao"
     type: scholar
-    position: "Professor"
+    position: "Professor of Computer Science"
     institution: "Hebei University of Economics and Business, China"
     period: "Feb 2025 – Feb 2026"
     focus: "Student engagement and sense of belonging in engineering and STEM education; quantitative analysis"
@@ -49,7 +49,7 @@ visitors:
 
   - name: "Yihan Gao"
     type: student
-    position: "Master's student"
+    position: "Master's student in English Language and Literature"
     institution: "Nanjing Normal University, China"
     period: "May 2025 – Oct 2025"
     focus: "Survey design and evaluation of STEM summer camp programs; learning assistants at TSU"
@@ -59,7 +59,7 @@ visitors:
 
   - name: "Hanwen Cao"
     type: student
-    position: "Master's student"
+    position: "Master's student in English Language and Literature"
     institution: "Yangzhou University, China"
     period: "Feb 2026 – Jun 2026"
     focus: "Generative AI adoption and STEM students' learning experiences"
@@ -69,7 +69,7 @@ visitors:
 
   - name: "Tong Wu"
     type: student
-    position: "Master's student"
+    position: "Master's student in English Language and Literature"
     institution: "Yangzhou University, China"
     period: "Feb 2026 – Jun 2026"
     focus: "AI-enhanced learning analytics in STEM education"
