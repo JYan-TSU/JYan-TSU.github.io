@@ -83,7 +83,7 @@ visitors:
 # Team activity photos (Team page). Put files in assets/img/activities/.
 gallery:
   - file: "craig-benson-visit.jpg"
-    caption: "Dr. Lin Li introducing Dr. Craig H. Benson, Member of the U.S. National Academy of Engineering, during his visit to TSU"
+    caption: "Dr. Lin Li introducing Dr. Craig H. Benson, Member of the U.S. National Academy of Engineering, at TSU"
   - file: "session-chair.jpg"
     caption: "Dr. Jing Yan serving as session chair at a conference"
   - file: "asee-se-2026-memphis.jpg"
