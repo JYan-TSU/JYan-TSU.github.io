@@ -543,9 +543,6 @@ body { line-height: 1.55; }
 .ra-box li, .ra-box li:first-child { border-top: 0; padding: 4px 0; }
 @media (max-width: 860px) { .ra-box ul { grid-template-columns: 1fr; } }
 .faculty-card .visitor-photo { aspect-ratio: 4 / 5; object-position: center top; }
-/* Faculty cards: photo left, text right, three in one row */
-.faculty-grid .faculty-card { flex-direction: row; align-items: stretch; }
-.faculty-grid .faculty-card .visitor-photo { width: 104px; height: 130px; aspect-ratio: auto; flex: none; object-position: center top; }
-.faculty-grid .faculty-card .visitor-body { padding: 10px 14px; }
-.faculty-grid .faculty-card h4 { white-space: nowrap; }
+/* Faculty cards: tall photo like visitor cards, three in one row */
+.faculty-grid .faculty-card h4 { white-space: nowrap; font-size: .98rem; }
 @media (max-width: 1000px) { .faculty-grid .faculty-card h4 { white-space: normal; } }
