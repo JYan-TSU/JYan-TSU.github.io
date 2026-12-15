@@ -5,13 +5,13 @@
 # ---------------------------------------------------------------
 
 faculty:
-  - name: "Dr. Lin Li"
+  - name: "Lin Li, Ph.D."
     photo: "lin-li.jpg"
     detail: "Professor of Civil and Architectural Engineering; Dean, College of Engineering, Tennessee State University"
-  - name: "Dr. Shihui Liu"
+  - name: "Shihui Liu, Ph.D."
     photo: "shihui-liu.jpg"
     detail: "Assistant Professor of Civil Engineering, Department of Civil and Architectural Engineering, College of Engineering, Tennessee State University"
-  - name: "Dr. Martene L. Stanberry"
+  - name: "Martene L. Stanberry, Ph.D."
     photo: "martene-stanberry.jpg"
     detail: "Professor of Mathematics, Department of Mathematical Sciences, College of Life and Physical Sciences, Tennessee State University"
 
@@ -30,7 +30,7 @@ collaborators: []
 #   period:   visit dates, e.g. "Sep 2024 – Aug 2025"
 #   focus:    what they worked on during the visit
 visitors:
-  - name: "Dr. Li Yang"
+  - name: "Li Yang, Ph.D."
     type: scholar
     position: "Associate Professor of Pragmatics"
     institution: "Nanjing University of Posts and Telecommunications, China"
@@ -40,7 +40,7 @@ visitors:
     photo: "li-yang.jpg"
     areas: [stem, hbcu]
 
-  - name: "Dr. Xia Zhao"
+  - name: "Xia Zhao, Ph.D."
     type: scholar
     position: "Professor of Computer Science"
     institution: "Hebei University of Economics and Business, China"
@@ -83,19 +83,19 @@ visitors:
 # Team activity photos (Team page). Put files in assets/img/activities/.
 gallery:
   - file: "craig-benson-visit.jpg"
-    caption: "Dr. Lin Li introducing Dr. Craig H. Benson, Member of the U.S. National Academy of Engineering, during his visit to TSU"
+    caption: "Lin Li, Ph.D., introducing Craig H. Benson, Ph.D., Member of the U.S. National Academy of Engineering, during his visit to TSU"
   - file: "session-chair.jpg"
-    caption: "Dr. Jing Yan serving as session chair at a conference"
+    caption: "Jing Yan, Ph.D., serving as session chair at a conference"
   - file: "asee-se-2026-memphis.jpg"
     caption: "Team members at a conference. From left: Li Yang, Tong Wu, Hanwen Cao, Jing Yan, Lin Li"
   - file: "asee-se-2026-presentation.jpg"
     caption: "Hanwen Cao presenting at a conference"
   - file: "li-yang-presentation.jpg"
-    caption: "Dr. Li Yang presenting at a conference"
+    caption: "Li Yang, Ph.D., presenting at a conference"
   - file: "asee-se-2026-group.jpg"
     caption: "Team members at a conference"
   - file: "learning-assistants.jpg"
-    caption: "Yihan Gao, Jing Yan, and Dr. Stanberry with Learning Assistants"
+    caption: "Yihan Gao, Jing Yan, Ph.D., and Martene L. Stanberry, Ph.D., with Learning Assistants"
   - file: "concrete-canoe-team.jpg"
     caption: "ASCE Concrete Canoe Competition, 2023"
   - file: "concrete-canoe-2025.jpg"

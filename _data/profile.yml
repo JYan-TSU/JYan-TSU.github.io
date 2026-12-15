@@ -4,7 +4,7 @@
 # highlighted in yellow on the site until you replace it.
 # ---------------------------------------------------------------
 
-name: "Dr. Jing Yan"
+name: "Jing Yan, Ph.D."
 short_name: "Jing Yan"
 title: "Research Associate Professor of Engineering Education"
 college: "College of Engineering"
@@ -45,8 +45,8 @@ education:
 # Biography paragraphs (Biography page).
 bio:
   - >-
-    Dr. Jing Yan is a Research Associate Professor of Engineering Education in the
-    College of Engineering at Tennessee State University. Dr. Yan's research focuses on the intersection of artificial
+    Jing Yan, Ph.D., is a Research Associate Professor of Engineering Education in the
+    College of Engineering at Tennessee State University. Yan's research focuses on the intersection of artificial
     intelligence, learning analytics, and STEM education, with an emphasis on
     understanding and improving student learning and success in higher education.
 
