@@ -13,22 +13,8 @@ description: "Faculty collaborators, research assistants, and visiting scholars 
 
 <section class="section section-tight">
   <div class="wrap">
-    {% if team.faculty.size > 0 %}
-    <h2 class="section-title">Faculty Collaborators</h2>
-    <div class="grid grid-4 visitor-grid faculty-grid">
-      {% for m in team.faculty %}
-      <article class="card visitor-card faculty-card">
-        {% if m.photo %}<img class="visitor-photo" src="{{ '/assets/img/faculty/' | append: m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% endif %}
-        <div class="visitor-body">
-          <h4>{{ m.name }}</h4>
-          {% if m.detail != "" %}<p class="meta">{{ m.detail }}</p>{% endif %}
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-    {% endif %}
     {% if team.research_assistants.size > 0 %}
-    <h2 class="section-title ra-title">Research Assistant{% if team.research_assistants.size > 1 %}s{% endif %}</h2>
+    <h2 class="section-title">Research Assistant{% if team.research_assistants.size > 1 %}s{% endif %}</h2>
     <div class="card people-box ra-box">
       <ul>{% for m in team.research_assistants %}<li><strong>{{ m.name }}</strong>{% if m.detail != "" %}<span>{{ m.detail }}</span>{% endif %}</li>{% endfor %}</ul>
     </div>
@@ -58,8 +44,27 @@ description: "Faculty collaborators, research assistants, and visiting scholars 
 </section>
 {% endif %}
 
+<section class="section section-tight" id="faculty">
+  <div class="wrap">
+    {% if team.faculty.size > 0 %}
+    <h2 class="section-title">Faculty Collaborators</h2>
+    <div class="grid grid-4 visitor-grid faculty-grid">
+      {% for m in team.faculty %}
+      <article class="card visitor-card faculty-card">
+        {% if m.photo %}<img class="visitor-photo" src="{{ '/assets/img/faculty/' | append: m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% endif %}
+        <div class="visitor-body">
+          <h4>{{ m.name }}</h4>
+          {% if m.detail != "" %}<p class="meta">{{ m.detail }}</p>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+
 {% if team.gallery.size > 0 %}
-<section class="section section-tight" id="activities">
+<section class="section section-alt section-tight" id="activities">
   <div class="wrap">
     <h2 class="section-title">Team Activities</h2>
     <div class="grid grid-3 gallery">
