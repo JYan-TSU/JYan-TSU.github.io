@@ -59,7 +59,7 @@ visitors:
 
   - name: "Hanwen Cao"
     type: student
-    position: "Master's student in English Language and Literature"
+    position: "Master's student in English Education"
     institution: "Yangzhou University, China"
     period: "Feb 2026 – Jun 2026"
     focus: "Generative AI adoption and STEM students' learning experiences"
@@ -69,7 +69,7 @@ visitors:
 
   - name: "Tong Wu"
     type: student
-    position: "Master's student in English Language and Literature"
+    position: "Master's student in Applied Linguistics"
     institution: "Yangzhou University, China"
     period: "Feb 2026 – Jun 2026"
     focus: "AI-enhanced learning analytics in STEM education"
