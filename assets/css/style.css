@@ -546,3 +546,8 @@ body { line-height: 1.55; }
 /* Faculty cards: tall photo like visitor cards, three in one row */
 .faculty-grid .faculty-card h4 { white-space: nowrap; font-size: .98rem; }
 @media (max-width: 1000px) { .faculty-grid .faculty-card h4 { white-space: normal; } }
+/* Faculty: wider cards (3 per row), photo kept at previous size */
+.faculty-grid { gap: 28px; }
+.faculty-grid .faculty-card { align-items: center; padding-top: 14px; }
+.faculty-grid .faculty-card .visitor-photo { width: 220px; height: 275px; aspect-ratio: auto; border-radius: 8px; }
+.faculty-grid .faculty-card .visitor-body { align-self: stretch; padding: 12px 20px 16px; }
