@@ -474,3 +474,51 @@ body { line-height: 1.55; }
 .proj-title { font-weight: 400; }
 .proj-rows .role, .proj-rows strong { font-weight: 400; }
 .pub .cite { font-family: "Times New Roman", Times, serif; font-size: 1.05rem; }
+
+/* ---------- Soft pastel (macaron) palette (2026-12-15) ---------- */
+:root {
+  --mac-lavender: #f1ecfb; --mac-lavender-2: #e4dbf6; --mac-lavender-ink: #4b3a7a;
+  --mac-sky: #e8f2fb;      --mac-sky-2: #d6e7f7;      --mac-sky-ink: #1f4e79;
+  --mac-mint: #e7f5ee;     --mac-mint-2: #d2ecdf;     --mac-mint-ink: #22603f;
+  --mac-peach: #fdf0e8;    --mac-peach-2: #f8dccb;    --mac-peach-ink: #8a4a26;
+  --mac-butter: #fdf7e2;   --mac-pink: #fbeef3;
+}
+.hero { background: linear-gradient(135deg, var(--mac-lavender) 0%, var(--mac-sky) 55%, var(--mac-mint) 100%); border-bottom: 0; }
+.section-alt { background: var(--mac-butter); }
+.site-footer { background: var(--mac-lavender); border-top: 0; }
+.page-head { background: linear-gradient(90deg, var(--mac-sky) 0%, var(--mac-lavender) 100%); border-bottom: 0; }
+
+/* Home: research-area chips, one pastel each */
+.area-chips .area-chip { border-color: transparent; }
+.area-chips .area-chip:nth-child(1) { background: var(--mac-lavender-2); }
+.area-chips .area-chip:nth-child(2) { background: var(--mac-sky-2); }
+.area-chips .area-chip:nth-child(3) { background: var(--mac-mint-2); }
+.home-service { background: transparent; }
+
+/* Research: area cards in three pastels, tags match */
+.area-cards .area-card { border-color: transparent; }
+.area-cards .area-card:nth-child(1) { background: var(--mac-lavender); }
+.area-cards .area-card:nth-child(2) { background: var(--mac-sky); }
+.area-cards .area-card:nth-child(3) { background: var(--mac-mint); }
+.area-cards .area-card:nth-child(1) .topic-tags li, .area-cards .area-card:nth-child(1) .icon-wrap { background: var(--mac-lavender-2); color: var(--mac-lavender-ink); }
+.area-cards .area-card:nth-child(2) .topic-tags li, .area-cards .area-card:nth-child(2) .icon-wrap { background: var(--mac-sky-2); color: var(--mac-sky-ink); }
+.area-cards .area-card:nth-child(3) .topic-tags li, .area-cards .area-card:nth-child(3) .icon-wrap { background: var(--mac-mint-2); color: var(--mac-mint-ink); }
+.area-cards .area-members { border-top-color: rgba(0,0,0,.08); }
+
+/* Team: people boxes and visitor cards */
+.people-cols .people-box:nth-child(1) { background: var(--mac-peach); border-color: transparent; }
+.people-cols .people-box:nth-child(2) { background: var(--mac-sky); border-color: transparent; }
+.people-box li { border-top-color: rgba(0,0,0,.07); }
+.visitor-card { border-color: transparent; box-shadow: 0 1px 3px rgba(40,40,80,.06); }
+.cta { background: var(--mac-lavender-2); color: var(--ink); }
+.cta p { color: var(--ink); }
+
+/* Contact card */
+.contact-card { background: var(--mac-mint); border-color: transparent; }
+.contact-card .contact-list li { border-bottom-color: rgba(0,0,0,.07); }
+
+/* Publications: clear section titles */
+.pub-section-title { display: block; font-size: 1.4rem; font-weight: 600; padding: 10px 16px; margin: 0 0 .6rem; border: 0; border-left: 5px solid; border-radius: 8px; }
+#journal .pub-section-title { background: var(--mac-sky); border-left-color: #7fb0dc; color: var(--mac-sky-ink); }
+#conference .pub-section-title { background: var(--mac-peach); border-left-color: #eba887; color: var(--mac-peach-ink); }
+.pub-section + .pub-section { margin-top: 2rem; }
