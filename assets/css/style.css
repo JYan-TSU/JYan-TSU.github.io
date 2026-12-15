@@ -564,4 +564,4 @@ body { line-height: 1.55; }
 /* Two fonts only (Jing, 2026-12-15): Times New Roman (--serif) for name, headings, citations; Inter (--sans) for everything else */
 
 /* Smaller, lighter hero name (Jing, 2026-12-15) */
-.hero .hero-text h1 { font-size: clamp(1.6rem, 3.2vw, 2.1rem); font-weight: 400; letter-spacing: 0; }
+.hero .hero-text h1 { font-size: clamp(1.6rem, 3.2vw, 2.1rem); font-weight: 700; letter-spacing: 0; }
