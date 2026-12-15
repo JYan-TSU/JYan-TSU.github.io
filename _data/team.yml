@@ -6,8 +6,10 @@
 
 faculty:
   - name: "Dr. Lin Li"
+    photo: "lin-li.jpg"
     detail: "Professor of Civil Engineering; Dean, College of Engineering, Tennessee State University"
   - name: "Dr. Shihui Liu"
+    photo: "shihui-liu.jpg"
     detail: "Assistant Professor of Civil Engineering, College of Engineering, Tennessee State University"
 
 research_assistants:
