@@ -542,3 +542,4 @@ body { line-height: 1.55; }
 .ra-box ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 24px; }
 .ra-box li, .ra-box li:first-child { border-top: 0; padding: 4px 0; }
 @media (max-width: 860px) { .ra-box ul { grid-template-columns: 1fr; } }
+.faculty-card .visitor-photo { aspect-ratio: 4 / 5; object-position: center top; }
