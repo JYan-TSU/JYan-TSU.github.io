@@ -564,3 +564,6 @@ body { line-height: 1.55; }
 /* Palatino for headings, header name and publication citations (2026-12-15) */
 :root { --serif: "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", P052, Georgia, serif; }
 .pub .cite, #publications .pub .cite { font-family: "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", P052, Georgia, serif; font-size: 1rem; }
+
+/* Smaller, lighter hero name (Jing, 2026-12-15) */
+.hero .hero-text h1 { font-size: clamp(1.6rem, 3.2vw, 2.1rem); font-weight: 400; letter-spacing: 0; }
