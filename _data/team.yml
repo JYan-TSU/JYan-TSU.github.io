@@ -11,6 +11,9 @@ faculty:
   - name: "Dr. Shihui Liu"
     photo: "shihui-liu.jpg"
     detail: "Assistant Professor of Civil Engineering, College of Engineering, Tennessee State University"
+  - name: "Dr. Martene L. Stanberry"
+    photo: "martene-stanberry.jpg"
+    detail: "Professor of Mathematics; Faculty Senate Chair (2026–2028), Tennessee State University"
 
 research_assistants:
   - name: "Yanqing Lou"
