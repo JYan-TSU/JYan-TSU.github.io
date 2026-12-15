@@ -7,13 +7,13 @@
 faculty:
   - name: "Dr. Lin Li"
     photo: "lin-li.jpg"
-    detail: "Professor of Civil and Architectural Engineering; Dean, College of Engineering"
+    detail: "Professor of Civil and Architectural Engineering; Dean, College of Engineering, Tennessee State University"
   - name: "Dr. Shihui Liu"
     photo: "shihui-liu.jpg"
-    detail: "Assistant Professor of Civil Engineering, College of Engineering"
+    detail: "Assistant Professor of Civil Engineering, College of Engineering, Tennessee State University"
   - name: "Dr. Martene L. Stanberry"
     photo: "martene-stanberry.jpg"
-    detail: "Professor of Mathematics, Department of Mathematical Sciences"
+    detail: "Professor of Mathematics, Department of Mathematical Sciences, College of Life and Physical Sciences, Tennessee State University"
 
 research_assistants:
   - name: "Yanqing Lou"
