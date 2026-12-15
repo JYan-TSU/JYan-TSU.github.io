@@ -48,7 +48,7 @@ description: "Faculty collaborators, research assistants, and visiting scholars 
   <div class="wrap">
     {% if team.faculty.size > 0 %}
     <h2 class="section-title">Faculty Collaborators</h2>
-    <div class="grid grid-4 visitor-grid faculty-grid">
+    <div class="grid grid-3 faculty-grid">
       {% for m in team.faculty %}
       <article class="card visitor-card faculty-card">
         {% if m.photo %}<img class="visitor-photo" src="{{ '/assets/img/faculty/' | append: m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% endif %}
