@@ -551,3 +551,11 @@ body { line-height: 1.55; }
 .faculty-grid .faculty-card { align-items: center; padding-top: 14px; }
 .faculty-grid .faculty-card .visitor-photo { width: 220px; height: 275px; aspect-ratio: auto; border-radius: 8px; }
 .faculty-grid .faculty-card .visitor-body { align-self: stretch; padding: 12px 20px 16px; }
+
+/* Publications: full width, numbered rows with light-blue accents (2026-12-15) */
+#publications .pub-list { counter-reset: pubn; }
+#publications .pub { counter-increment: pubn; position: relative; padding: 10px 14px 10px 52px; border-bottom: 0; border-radius: 8px; }
+#publications .pub:nth-child(odd) { background: #f5f9fe; }
+#publications .pub::before { content: counter(pubn); position: absolute; left: 12px; top: 11px; width: 26px; height: 26px; border-radius: 50%; background: var(--mac-sky-2); color: var(--mac-sky-ink); font-size: .78rem; font-weight: 600; display: grid; place-items: center; font-family: var(--sans); }
+#publications .pub:hover { background: var(--mac-sky); }
+.pub-note { margin-left: 2px; }
