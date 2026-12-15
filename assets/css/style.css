@@ -524,3 +524,21 @@ body { line-height: 1.55; }
 .pub-section + .pub-section { margin-top: 2rem; }
 .people-box li.has-photo { display: flex; gap: 12px; align-items: flex-start; padding: 8px 0; }
 .faculty-photo { width: 72px; height: 90px; object-fit: cover; border-radius: 8px; flex: none; }
+
+/* Unified light-blue pastel (Jing, 2026-12-15): every tint uses one blue */
+:root {
+  --mac-sky: #eaf3fc; --mac-sky-2: #d6e7f7; --mac-sky-ink: #1f4e79;
+  --mac-lavender: var(--mac-sky); --mac-lavender-2: var(--mac-sky-2); --mac-lavender-ink: var(--mac-sky-ink);
+  --mac-mint: var(--mac-sky);     --mac-mint-2: var(--mac-sky-2);     --mac-mint-ink: var(--mac-sky-ink);
+  --mac-peach: var(--mac-sky);    --mac-peach-2: var(--mac-sky-2);    --mac-peach-ink: var(--mac-sky-ink);
+  --mac-butter: #f3f8fd;
+}
+.hero { background: linear-gradient(180deg, #e6f0fb 0%, #f3f8fd 100%); }
+.page-head { background: var(--mac-sky); }
+#conference .pub-section-title, #journal .pub-section-title { border-left-color: #7fb0dc; }
+.faculty-card .visitor-photo { object-position: center 25%; }
+.ra-title { margin-top: 1.4rem; }
+.ra-box { background: var(--mac-sky); border-color: transparent; }
+.ra-box ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 24px; }
+.ra-box li, .ra-box li:first-child { border-top: 0; padding: 4px 0; }
+@media (max-width: 860px) { .ra-box ul { grid-template-columns: 1fr; } }

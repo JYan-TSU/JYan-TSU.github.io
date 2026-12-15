@@ -13,26 +13,26 @@ description: "Faculty collaborators, research assistants, and visiting scholars 
 
 <section class="section section-tight">
   <div class="wrap">
-    <div class="grid grid-2 people-cols">
-      {% if team.faculty.size > 0 %}
-      <div class="card people-box">
-        <h2>Faculty Collaborators</h2>
-        <ul>{% for m in team.faculty %}<li class="{% if m.photo %}has-photo{% endif %}">{% if m.photo %}<img class="faculty-photo" src="{{ '/assets/img/faculty/' | append: m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% endif %}<div><strong>{{ m.name }}</strong>{% if m.detail != "" %}<span>{{ m.detail }}</span>{% endif %}</div></li>{% endfor %}</ul>
-      </div>
-      {% endif %}
-      {% if team.research_assistants.size > 0 %}
-      <div class="card people-box">
-        <h2>Research Assistant{% if team.research_assistants.size > 1 %}s{% endif %}</h2>
-        <ul>{% for m in team.research_assistants %}<li><strong>{{ m.name }}</strong>{% if m.detail != "" %}<span>{{ m.detail }}</span>{% endif %}</li>{% endfor %}</ul>
-      </div>
-      {% endif %}
-      {% if team.collaborators.size > 0 %}
-      <div class="card people-box">
-        <h2>Research Collaborators</h2>
-        <ul>{% for m in team.collaborators %}<li><strong>{{ m.name }}</strong>{% if m.detail != "" %}<span>{{ m.detail }}</span>{% endif %}</li>{% endfor %}</ul>
-      </div>
-      {% endif %}
+    {% if team.faculty.size > 0 %}
+    <h2 class="section-title">Faculty Collaborators</h2>
+    <div class="grid grid-3 visitor-grid faculty-grid">
+      {% for m in team.faculty %}
+      <article class="card visitor-card faculty-card">
+        {% if m.photo %}<img class="visitor-photo" src="{{ '/assets/img/faculty/' | append: m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% endif %}
+        <div class="visitor-body">
+          <h4>{{ m.name }}</h4>
+          {% if m.detail != "" %}<p class="meta">{{ m.detail }}</p>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
     </div>
+    {% endif %}
+    {% if team.research_assistants.size > 0 %}
+    <h2 class="section-title ra-title">Research Assistant{% if team.research_assistants.size > 1 %}s{% endif %}</h2>
+    <div class="card people-box ra-box">
+      <ul>{% for m in team.research_assistants %}<li><strong>{{ m.name }}</strong>{% if m.detail != "" %}<span>{{ m.detail }}</span>{% endif %}</li>{% endfor %}</ul>
+    </div>
+    {% endif %}
   </div>
 </section>
 
