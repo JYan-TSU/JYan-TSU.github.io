@@ -569,3 +569,8 @@ body { line-height: 1.55; }
 /* Research Assistants as photo cards (2026-12-16) */
 .ra-grid .faculty-card { background: var(--mac-sky); }
 .ra-grid .visitor-photo-empty { background: #fff; }
+
+/* Home quote (2026-12-16) */
+.hero-quote { margin: 10px 0 14px; padding: 6px 0 6px 16px; border-left: 3px solid #7fb0dc; max-width: 560px; }
+.hero-quote p { margin: 0; font-family: var(--serif); font-style: italic; font-size: 1.12rem; line-height: 1.45; color: var(--mac-sky-ink); }
+.hero-quote cite { display: block; margin-top: 4px; font-family: var(--serif); font-style: normal; font-size: .9rem; color: var(--muted); letter-spacing: .03em; }

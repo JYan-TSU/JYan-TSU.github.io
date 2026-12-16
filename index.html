@@ -9,6 +9,10 @@ title: Home
       <p class="eyebrow">{{ p.college }} · {{ p.institution }}</p>
       <h1>{{ p.name }}</h1>
       <p class="hero-title">{{ p.title }}</p>
+      <blockquote class="hero-quote">
+        <p>&ldquo;The mind is not a vessel to be filled, but a fire to be kindled.&rdquo;</p>
+        <cite>&mdash; Plutarch</cite>
+      </blockquote>
       <p class="lead">{% for para in p.bio %}{{ para }}{% endfor %}</p>
       <div class="actions">
         <a class="btn btn-primary" href="{{ '/research/' | relative_url }}">Research</a>
