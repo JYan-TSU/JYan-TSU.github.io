@@ -20,6 +20,7 @@ research_assistants:
     photo: "yanqing-lou.jpg"
     detail: "M.S. in Computer Science, Northeastern University"
   - name: "William Guo"
+    photo: "william-guo.jpg"
     detail: "High school student, Montgomery Bell Academy"
 
 # External research collaborators (other institutions).
