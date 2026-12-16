@@ -11,29 +11,10 @@ description: "Faculty collaborators, research assistants, and visiting scholars 
   </div>
 </section>
 
-<section class="section section-tight">
-  <div class="wrap">
-    {% if team.research_assistants.size > 0 %}
-    <h2 class="section-title">Research Assistant{% if team.research_assistants.size > 1 %}s{% endif %}</h2>
-    <div class="grid grid-3 visitor-grid faculty-grid ra-grid">
-      {% for m in team.research_assistants %}
-      <article class="card visitor-card faculty-card">
-        {% if m.photo and m.photo != "" %}<img class="visitor-photo" src="{{ '/assets/img/team/' | append: m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% else %}<div class="visitor-photo visitor-photo-empty" aria-hidden="true">{% include icon.html name="person" %}</div>{% endif %}
-        <div class="visitor-body">
-          <h4>{{ m.name }}</h4>
-          {% if m.detail != "" %}<p class="meta">{{ m.detail }}</p>{% endif %}
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-    {% endif %}
-  </div>
-</section>
-
 {% if team.visitors.size > 0 %}
 {% assign v_scholars = team.visitors | where: "type", "scholar" %}
 {% assign v_students = team.visitors | where: "type", "student" %}
-<section class="section section-alt section-tight" id="visitors">
+<section class="section section-tight" id="visitors">
   <div class="wrap">
     <h2 class="section-title">Visiting Scholars and Students</h2>
     {% if v_scholars.size > 0 %}
@@ -51,6 +32,25 @@ description: "Faculty collaborators, research assistants, and visiting scholars 
   </div>
 </section>
 {% endif %}
+
+<section class="section section-alt section-tight">
+  <div class="wrap">
+    {% if team.research_assistants.size > 0 %}
+    <h2 class="section-title">Research Assistant{% if team.research_assistants.size > 1 %}s{% endif %}</h2>
+    <div class="grid grid-3 visitor-grid faculty-grid ra-grid">
+      {% for m in team.research_assistants %}
+      <article class="card visitor-card faculty-card">
+        {% if m.photo and m.photo != "" %}<img class="visitor-photo" src="{{ '/assets/img/team/' | append: m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% else %}<div class="visitor-photo visitor-photo-empty" aria-hidden="true">{% include icon.html name="person" %}</div>{% endif %}
+        <div class="visitor-body">
+          <h4>{{ m.name }}</h4>
+          {% if m.detail != "" %}<p class="meta">{{ m.detail }}</p>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
 
 <section class="section section-tight" id="faculty">
   <div class="wrap">
