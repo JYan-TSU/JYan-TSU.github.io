@@ -17,6 +17,7 @@ faculty:
 
 research_assistants:
   - name: "Yanqing Lou"
+    photo: "yanqing-lou.jpg"
     detail: "M.S. in Computer Science, Northeastern University"
   - name: "William Guo"
     detail: "High school student, Montgomery Bell Academy"

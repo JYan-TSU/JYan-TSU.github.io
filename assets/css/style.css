@@ -565,3 +565,7 @@ body { line-height: 1.55; }
 
 /* Smaller, lighter hero name (Jing, 2026-12-15) */
 .hero .hero-text h1 { font-size: clamp(1.6rem, 3.2vw, 2.1rem); font-weight: 700; letter-spacing: 0; }
+
+/* Research Assistants as photo cards (2026-12-16) */
+.ra-grid .faculty-card { background: var(--mac-sky); }
+.ra-grid .visitor-photo-empty { background: #fff; }

@@ -15,8 +15,16 @@ description: "Faculty collaborators, research assistants, and visiting scholars 
   <div class="wrap">
     {% if team.research_assistants.size > 0 %}
     <h2 class="section-title">Research Assistant{% if team.research_assistants.size > 1 %}s{% endif %}</h2>
-    <div class="card people-box ra-box">
-      <ul>{% for m in team.research_assistants %}<li><strong>{{ m.name }}</strong>{% if m.detail != "" %}<span>{{ m.detail }}</span>{% endif %}</li>{% endfor %}</ul>
+    <div class="grid grid-3 visitor-grid faculty-grid ra-grid">
+      {% for m in team.research_assistants %}
+      <article class="card visitor-card faculty-card">
+        {% if m.photo and m.photo != "" %}<img class="visitor-photo" src="{{ '/assets/img/team/' | append: m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% else %}<div class="visitor-photo visitor-photo-empty" aria-hidden="true">{% include icon.html name="person" %}</div>{% endif %}
+        <div class="visitor-body">
+          <h4>{{ m.name }}</h4>
+          {% if m.detail != "" %}<p class="meta">{{ m.detail }}</p>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
     </div>
     {% endif %}
   </div>
