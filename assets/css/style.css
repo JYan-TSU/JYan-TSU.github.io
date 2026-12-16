@@ -576,3 +576,7 @@ body { line-height: 1.55; }
 .hero-quote cite { display: block; margin-top: 4px; font-family: var(--serif); font-style: normal; font-size: .9rem; color: var(--muted); letter-spacing: .03em; }
 .hero-quote { max-width: none; padding: 2px 0 2px 14px; margin: 8px 0 12px; }
 .hero-quote cite { display: inline; margin: 0 0 0 6px; white-space: nowrap; }
+
+/* Justified home intro (Jing, 2026-12-16) */
+.hero .lead { text-align: justify; text-justify: inter-word; }
+@media (max-width: 600px) { .hero .lead { text-align: left; } }
