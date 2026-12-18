@@ -14,26 +14,29 @@ description: "Faculty collaborators, research assistants, and visiting professor
 {% if team.visitors.size > 0 %}
 {% assign v_scholars = team.visitors | where: "type", "scholar" %}
 {% assign v_students = team.visitors | where: "type", "student" %}
+{% if v_scholars.size > 0 %}
 <section class="section section-tight" id="visitors">
   <div class="wrap">
-    <h2 class="section-title">Visiting Professors and Students</h2>
-    {% if v_scholars.size > 0 %}
-    <h3 class="subhead">Visiting Professors</h3>
+    <h2 class="section-title">Visiting Professors</h2>
     <div class="grid grid-3 visitor-grid">
       {% for m in v_scholars %}{% include visitor.html m=m %}{% endfor %}
     </div>
-    {% endif %}
-    {% if v_students.size > 0 %}
-    <h3 class="subhead">Visiting Students</h3>
-    <div class="grid grid-3 visitor-grid">
-      {% for m in v_students %}{% include visitor.html m=m %}{% endfor %}
-    </div>
-    {% endif %}
   </div>
 </section>
 {% endif %}
+{% if v_students.size > 0 %}
+<section class="section section-alt section-tight" id="visiting-students">
+  <div class="wrap">
+    <h2 class="section-title">Visiting Students</h2>
+    <div class="grid grid-3 visitor-grid">
+      {% for m in v_students %}{% include visitor.html m=m %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+{% endif %}
 
-<section class="section section-alt section-tight" id="faculty">
+<section class="section section-tight" id="faculty">
   <div class="wrap">
     {% if team.faculty.size > 0 %}
     <h2 class="section-title">Faculty Collaborators</h2>
@@ -53,7 +56,7 @@ description: "Faculty collaborators, research assistants, and visiting professor
 </section>
 
 {% if team.gallery.size > 0 %}
-<section class="section section-tight">
+<section class="section section-alt section-tight">
   <div class="wrap">
     {% if team.research_assistants.size > 0 %}
     <h2 class="section-title">Research Assistant{% if team.research_assistants.size > 1 %}s{% endif %}</h2>
@@ -72,7 +75,7 @@ description: "Faculty collaborators, research assistants, and visiting professor
   </div>
 </section>
 
-<section class="section section-alt section-tight" id="activities">
+<section class="section section-tight" id="activities">
   <div class="wrap">
     <h2 class="section-title">Team Activities</h2>
     <div class="grid grid-3 gallery">
